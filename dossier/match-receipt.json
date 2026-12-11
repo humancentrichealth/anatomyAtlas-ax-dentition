@@ -1,0 +1,989 @@
+{
+  "schema": "grok.anatomy-match/v1",
+  "write_root": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3",
+  "handoff_bytes": 66300,
+  "handoff_sha256": "cb61c074541e6be7fce4f207732d21742aac767fb57bb01749c1c54c9a10e9a2",
+  "checked_at": "2026-11-29T21:49:58.898224+00:00",
+  "claimed": [
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\audit.py",
+      "bytes": 29200,
+      "sha256": "bfb185002d9a7774894260a15038b0146b3b8754f68d328738ac547f9d863fd2",
+      "claimed": "bfb185002d9a7774894260a15038b0146b3b8754f68d328738ac547f9d863fd2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\author.py",
+      "bytes": 66765,
+      "sha256": "5711522f967120930a7a50b2b8bc6f3a73537b05416d4327acf314e971a80b74",
+      "claimed": "5711522f967120930a7a50b2b8bc6f3a73537b05416d4327acf314e971a80b74"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\canonical-neutral-controls\\adult-maxillary-and-mandibular-dental-arches-periodontal-ligament-and-pulp-chambers-skl2-compile.log",
+      "bytes": 1104,
+      "sha256": "8ff0fb02f752cdb85dfb9123c240867cf7d217e81e509be81e3dd9d38241a2b3",
+      "claimed": "8ff0fb02f752cdb85dfb9123c240867cf7d217e81e509be81e3dd9d38241a2b3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\canonical-neutral-controls\\adult-maxillary-and-mandibular-dental-arches-periodontal-ligament-and-pulp-chambers-skl2.hmc",
+      "bytes": 13865241,
+      "sha256": "e3ea1c0ac5f4a23fdf9a7c06094d80f7bdc385b835dbfe7a4e86cadd9350e149",
+      "claimed": "e3ea1c0ac5f4a23fdf9a7c06094d80f7bdc385b835dbfe7a4e86cadd9350e149"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\canonical-neutral-controls\\adult-maxillary-and-mandibular-dental-arches-periodontal-ligament-and-pulp-chambers-skl2.html",
+      "bytes": 18934798,
+      "sha256": "04ff0bc0bc1685248a912d6f9076e27abd5aa54b1f583955028ed208f6aa437f",
+      "claimed": "04ff0bc0bc1685248a912d6f9076e27abd5aa54b1f583955028ed208f6aa437f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\canonical-neutral-controls\\adult-maxillary-and-mandibular-dental-arches-periodontal-ligament-and-pulp-chambers-skl2.q42",
+      "bytes": 14162,
+      "sha256": "a69e8d0238de432ca98e4a88ef82604078edcabe5a8e79b7bd0e19bdd128ce3a",
+      "claimed": "a69e8d0238de432ca98e4a88ef82604078edcabe5a8e79b7bd0e19bdd128ce3a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\canonical-neutral-controls\\canonical-neutral-controls-preview.log",
+      "bytes": 134,
+      "sha256": "20c6bb976af4de6a7c480721fad074ad86698ed73b1da7570b44a27c1a4a16ac",
+      "claimed": "20c6bb976af4de6a7c480721fad074ad86698ed73b1da7570b44a27c1a4a16ac"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\canonical-neutral-controls\\canonical-neutral-controls-reopen.log",
+      "bytes": 644,
+      "sha256": "1bb03981a24f8501ec2add158f7cf93b03d997ecc45e732e57dc6e3545c6b759",
+      "claimed": "1bb03981a24f8501ec2add158f7cf93b03d997ecc45e732e57dc6e3545c6b759"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\canonical-neutral-controls\\canonical-neutral-controls-verify.log",
+      "bytes": 3214,
+      "sha256": "70cb6cf509d93ca909a526b9ddf8deb65ccf065c7e44447110135681da720d52",
+      "claimed": "70cb6cf509d93ca909a526b9ddf8deb65ccf065c7e44447110135681da720d52"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\canonical-neutral-controls\\element-compile.log",
+      "bytes": 861,
+      "sha256": "4f99c17100c36c117b8bed519b67e83a8b4c0dc15f93a1a3b8c3bac8f3020f55",
+      "claimed": "4f99c17100c36c117b8bed519b67e83a8b4c0dc15f93a1a3b8c3bac8f3020f55"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\canonical-neutral-controls\\element.n3",
+      "bytes": 40563,
+      "sha256": "81cdd169a0867e8c2f61caeab5ad851c83c900aec8c4bde39f304d7f87ea30e0",
+      "claimed": "81cdd169a0867e8c2f61caeab5ad851c83c900aec8c4bde39f304d7f87ea30e0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\canonical-neutral-controls\\element.q42",
+      "bytes": 14162,
+      "sha256": "d92988c1bea46ff2cfabfd44ecfe1473a2ffb9dba5bc890d6a6e8d4b38266813",
+      "claimed": "d92988c1bea46ff2cfabfd44ecfe1473a2ffb9dba5bc890d6a6e8d4b38266813"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\canonical-neutral-controls\\element.shacl.ttl",
+      "bytes": 1422,
+      "sha256": "a537d80cb18ea46dac74a106f9ec4554ace3a8e18eecffdb8ddffc92f1174135",
+      "claimed": "a537d80cb18ea46dac74a106f9ec4554ace3a8e18eecffdb8ddffc92f1174135"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\canonical-neutral-controls\\element.shex",
+      "bytes": 415,
+      "sha256": "7ade976d7a59b1273cfd22930cee35ca563870c040dcc2ad4a37e87e9ec00418",
+      "claimed": "7ade976d7a59b1273cfd22930cee35ca563870c040dcc2ad4a37e87e9ec00418"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\canonical-neutral-controls\\export\\adult-maxillary-and-mandibular-dental-arches-periodontal-ligament-and-pulp-chambers-skl2.10d",
+      "bytes": 953920,
+      "sha256": "683bb990df64771e0ec2d5968702480e9c1555fe88a968475aa7c7d26c0efbcf",
+      "claimed": "683bb990df64771e0ec2d5968702480e9c1555fe88a968475aa7c7d26c0efbcf"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\canonical-neutral-controls\\export\\adult-maxillary-and-mandibular-dental-arches-periodontal-ligament-and-pulp-chambers-skl2.sdfb",
+      "bytes": 458560,
+      "sha256": "12ea3867de429ad1d742590242dc09210d1b62c4cf66155fc570ecd00c4a8177",
+      "claimed": "12ea3867de429ad1d742590242dc09210d1b62c4cf66155fc570ecd00c4a8177"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\canonical-neutral-controls\\export\\authoring\\cutaways.vibe",
+      "bytes": 615,
+      "sha256": "90d9f31a1587da8cf57787c33204dde2c0c884cea4013b38a670a66f68f84541",
+      "claimed": "90d9f31a1587da8cf57787c33204dde2c0c884cea4013b38a670a66f68f84541"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\canonical-neutral-controls\\export\\authoring\\morphology-controls.vibe",
+      "bytes": 510571,
+      "sha256": "adf46e507fc3eb385ba8de648064d6f1aeb73962961409d4d6dea03394830c63",
+      "claimed": "adf46e507fc3eb385ba8de648064d6f1aeb73962961409d4d6dea03394830c63"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\canonical-neutral-controls\\export\\authoring\\radicular.vibe",
+      "bytes": 510253,
+      "sha256": "5dd7cadb76a46adcf02ecbd0697c5d301ff80ae3926430445c5bdfdf7ebbcc10",
+      "claimed": "5dd7cadb76a46adcf02ecbd0697c5d301ff80ae3926430445c5bdfdf7ebbcc10"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\canonical-neutral-controls\\export\\authoring\\source.vibe",
+      "bytes": 513054,
+      "sha256": "0072ba6fb9aaf2dc753616055aba6072456fabb094a8b18e84e85272934d0fce",
+      "claimed": "0072ba6fb9aaf2dc753616055aba6072456fabb094a8b18e84e85272934d0fce"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\canonical-neutral-controls\\export\\manifest.q42.yaml",
+      "bytes": 50130,
+      "sha256": "00e9a23ebf37a50fe7405695177dac66ec716943aff09a3581fab92b08274afe",
+      "claimed": "00e9a23ebf37a50fe7405695177dac66ec716943aff09a3581fab92b08274afe"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\canonical-neutral-controls\\export\\retained\\whole-arch-radicular-field.10d",
+      "bytes": 950720,
+      "sha256": "21588210b3f38d360997eb7e812c095f505fd0da5e5911a893b61ec7d0db3a10",
+      "claimed": "21588210b3f38d360997eb7e812c095f505fd0da5e5911a893b61ec7d0db3a10"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\canonical-neutral-controls\\export\\retained\\whole-arch-radicular-field.sdfb",
+      "bytes": 458560,
+      "sha256": "9ed6b48be42adaca11a9779efafff8c7f547183ff57c4a3fa40ee4273a75d61e",
+      "claimed": "9ed6b48be42adaca11a9779efafff8c7f547183ff57c4a3fa40ee4273a75d61e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\canonical-neutral-controls\\export\\rights\\authorship.n3",
+      "bytes": 687,
+      "sha256": "73ce0bee9d3270fb6327fa623d167b3aeba55c90c40bf59bfed3a18c4237cb45",
+      "claimed": "73ce0bee9d3270fb6327fa623d167b3aeba55c90c40bf59bfed3a18c4237cb45"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\canonical-neutral-controls\\export\\section-controls\\panoramic-coronal-arch.10d",
+      "bytes": 350976,
+      "sha256": "0aac849b9330fdd199646f2578dc3c6b6ba134d0bfe99c1a48d00d79440d2544",
+      "claimed": "0aac849b9330fdd199646f2578dc3c6b6ba134d0bfe99c1a48d00d79440d2544"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\canonical-neutral-controls\\export\\section-controls\\sagittal-incisor-molar.10d",
+      "bytes": 237952,
+      "sha256": "7ac95bf016281106c49f4f21fba9110c698ad41139ad56744cb46450a5f973a3",
+      "claimed": "7ac95bf016281106c49f4f21fba9110c698ad41139ad56744cb46450a5f973a3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\canonical-neutral-controls\\export\\sections\\axial-proximal-radicular-canals.json",
+      "bytes": 1254,
+      "sha256": "873b13099a17e36a60d3290b750af8ca0f0efac7d546869188d1ac182372ab48",
+      "claimed": "873b13099a17e36a60d3290b750af8ca0f0efac7d546869188d1ac182372ab48"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\canonical-neutral-controls\\export\\sections\\axial-pulp-chambers.json",
+      "bytes": 1255,
+      "sha256": "1d4ff51d37997cc747e39d43b04827414f3f105ba36c85f6d6ce1c7211561629",
+      "claimed": "1d4ff51d37997cc747e39d43b04827414f3f105ba36c85f6d6ce1c7211561629"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\canonical-neutral-controls\\export\\semantics\\adult-maxillary-and-mandibular-dental-arches-periodontal-ligament-and-pulp-chambers-skl2.q42",
+      "bytes": 14162,
+      "sha256": "a69e8d0238de432ca98e4a88ef82604078edcabe5a8e79b7bd0e19bdd128ce3a",
+      "claimed": "a69e8d0238de432ca98e4a88ef82604078edcabe5a8e79b7bd0e19bdd128ce3a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\canonical-neutral-controls\\export\\semantics\\element.n3",
+      "bytes": 40563,
+      "sha256": "81cdd169a0867e8c2f61caeab5ad851c83c900aec8c4bde39f304d7f87ea30e0",
+      "claimed": "81cdd169a0867e8c2f61caeab5ad851c83c900aec8c4bde39f304d7f87ea30e0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\canonical-neutral-controls\\export\\semantics\\element.q42",
+      "bytes": 14162,
+      "sha256": "d92988c1bea46ff2cfabfd44ecfe1473a2ffb9dba5bc890d6a6e8d4b38266813",
+      "claimed": "d92988c1bea46ff2cfabfd44ecfe1473a2ffb9dba5bc890d6a6e8d4b38266813"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\canonical-neutral-controls\\export\\semantics\\element.shacl.ttl",
+      "bytes": 1422,
+      "sha256": "a537d80cb18ea46dac74a106f9ec4554ace3a8e18eecffdb8ddffc92f1174135",
+      "claimed": "a537d80cb18ea46dac74a106f9ec4554ace3a8e18eecffdb8ddffc92f1174135"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\canonical-neutral-controls\\export\\semantics\\element.shex",
+      "bytes": 415,
+      "sha256": "7ade976d7a59b1273cfd22930cee35ca563870c040dcc2ad4a37e87e9ec00418",
+      "claimed": "7ade976d7a59b1273cfd22930cee35ca563870c040dcc2ad4a37e87e9ec00418"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\canonical-neutral-controls\\export\\semantics\\partonomy-rules.n3",
+      "bytes": 541,
+      "sha256": "00518b8dcedb66d79fffadaf3ad8928c8b333882f1c6123aaed9833d81757f41",
+      "claimed": "00518b8dcedb66d79fffadaf3ad8928c8b333882f1c6123aaed9833d81757f41"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\canonical-neutral-controls\\export\\species.md",
+      "bytes": 1671,
+      "sha256": "993a6b6232bd33dbe6813e61cb2ffa090d9fdf71aba1bfc82a3c801bc73d8ea8",
+      "claimed": "993a6b6232bd33dbe6813e61cb2ffa090d9fdf71aba1bfc82a3c801bc73d8ea8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\canonical-neutral-controls\\export\\supplement\\pulp-cast.10d",
+      "bytes": 525184,
+      "sha256": "c627141560347b72cd76683869035d6a31907c03ebd70d451c82b345e6e87082",
+      "claimed": "c627141560347b72cd76683869035d6a31907c03ebd70d451c82b345e6e87082"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\canonical-neutral-controls\\export\\supplement\\tooth-root-collar-dissection.10d",
+      "bytes": 192768,
+      "sha256": "f43b89a55cf3063a90eed1c402639fc6836828a6e75b95d7c04df7fd6695bfb1",
+      "claimed": "f43b89a55cf3063a90eed1c402639fc6836828a6e75b95d7c04df7fd6695bfb1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\canonical-neutral-controls\\export\\support\\mesh-registered-signed-paths.json",
+      "bytes": 283532,
+      "sha256": "c73409bb11120f016c75ae8aeef9f9b28977ac7c98a0be68f81d61ff534ef7aa",
+      "claimed": "c73409bb11120f016c75ae8aeef9f9b28977ac7c98a0be68f81d61ff534ef7aa"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\canonical-neutral-controls\\export\\support\\native-identity-and-registration.json",
+      "bytes": 4639,
+      "sha256": "d85e1f8803a800ff5d6704e5f29c1e09a18914a72100330f768270158fb830d4",
+      "claimed": "d85e1f8803a800ff5d6704e5f29c1e09a18914a72100330f768270158fb830d4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\canonical-neutral-controls\\export\\support\\paired-fields.json",
+      "bytes": 1603,
+      "sha256": "f8d3feff5c962614b7d33519dcd8f3f8eae74f887721fde0f0812faf38c60be3",
+      "claimed": "f8d3feff5c962614b7d33519dcd8f3f8eae74f887721fde0f0812faf38c60be3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\canonical-neutral-controls\\export\\support\\registered-apical-approach.json",
+      "bytes": 27930,
+      "sha256": "92de7d45b34a6ce1e0d3e522cb9360cce952bda42f8623c4859d4fe003b31608",
+      "claimed": "92de7d45b34a6ce1e0d3e522cb9360cce952bda42f8623c4859d4fe003b31608"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\canonical-neutral-controls\\export\\support\\registered-clearance.json",
+      "bytes": 13356,
+      "sha256": "c7d4c7555a2e07b797573b3004d3ab9ec501d293766ac69c3ced8fc765f2f17b",
+      "claimed": "c7d4c7555a2e07b797573b3004d3ab9ec501d293766ac69c3ced8fc765f2f17b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\canonical-neutral-controls\\export\\support\\section-audit.json",
+      "bytes": 48542,
+      "sha256": "72c65c32285f4428263ea78da9312815096f5fac74d377f392babc86a7e21b95",
+      "claimed": "72c65c32285f4428263ea78da9312815096f5fac74d377f392babc86a7e21b95"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\canonical-neutral-controls\\export\\support\\semantic-parity.json",
+      "bytes": 413167,
+      "sha256": "4cd37f496d4d26148b9b50ea55938e68b6681af4e5850b8890eeda7084211856",
+      "claimed": "4cd37f496d4d26148b9b50ea55938e68b6681af4e5850b8890eeda7084211856"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\canonical-neutral-controls\\export\\support\\signed-route-audit.json",
+      "bytes": 208919,
+      "sha256": "50625a1bd4e71177b3134d0a484673fd926546016f9249ec401a0e9822e214d5",
+      "claimed": "50625a1bd4e71177b3134d0a484673fd926546016f9249ec401a0e9822e214d5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\canonical-neutral-controls\\export\\support\\topology.json",
+      "bytes": 31728,
+      "sha256": "5df30ca79c3a49c5ee906aa7cd355bb59f6c8211fff249c57e30e418d9598fba",
+      "claimed": "5df30ca79c3a49c5ee906aa7cd355bb59f6c8211fff249c57e30e418d9598fba"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\canonical-neutral-controls\\manifest.q42.yaml",
+      "bytes": 50130,
+      "sha256": "00e9a23ebf37a50fe7405695177dac66ec716943aff09a3581fab92b08274afe",
+      "claimed": "00e9a23ebf37a50fe7405695177dac66ec716943aff09a3581fab92b08274afe"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\canonical-neutral-controls\\model-parameter-ledger.json",
+      "bytes": 1735,
+      "sha256": "04eb99a2a6ab90f064785aa9843450d63b4f73cf65f383bbcd9b2cc199023887",
+      "claimed": "04eb99a2a6ab90f064785aa9843450d63b4f73cf65f383bbcd9b2cc199023887"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\canonical-neutral-controls\\native-model-validation.json",
+      "bytes": 7685,
+      "sha256": "21e73cc38b7501c71fceaf06741b9eecd854992b7ab94dd54dd028732efb0b75",
+      "claimed": "21e73cc38b7501c71fceaf06741b9eecd854992b7ab94dd54dd028732efb0b75"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\canonical-neutral-controls\\partonomy-rules.n3",
+      "bytes": 541,
+      "sha256": "00518b8dcedb66d79fffadaf3ad8928c8b333882f1c6123aaed9833d81757f41",
+      "claimed": "00518b8dcedb66d79fffadaf3ad8928c8b333882f1c6123aaed9833d81757f41"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\canonical-neutral-controls\\physical-hmc-members.json",
+      "bytes": 15837,
+      "sha256": "e0193a557784283ca2e4c596cd96041763b4975c038ea6379a4a99c9231d4dd0",
+      "claimed": "e0193a557784283ca2e4c596cd96041763b4975c038ea6379a4a99c9231d4dd0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\canonical-neutral-controls\\preview\\front-view-assumed.png",
+      "bytes": 626646,
+      "sha256": "3e340c3bad94a2bf97bec209b715135c582a7dc8a64e6c59c53e8d33b1fbb0f1",
+      "claimed": "3e340c3bad94a2bf97bec209b715135c582a7dc8a64e6c59c53e8d33b1fbb0f1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\canonical-neutral-controls\\preview\\index.html",
+      "bytes": 2806544,
+      "sha256": "fd54d389748913454cdacbff16c017c5b4211af67b578e5250ed7ff04236ee2f",
+      "claimed": "fd54d389748913454cdacbff16c017c5b4211af67b578e5250ed7ff04236ee2f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\canonical-neutral-controls\\preview\\review-receipt.json",
+      "bytes": 3872,
+      "sha256": "cfb18006ef734c9c93ac37d84a53bcfb329129794e7b6e22c69ac6f8c88b0919",
+      "claimed": "cfb18006ef734c9c93ac37d84a53bcfb329129794e7b6e22c69ac6f8c88b0919"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\canonical-neutral-controls\\preview\\side-view-assumed.png",
+      "bytes": 624009,
+      "sha256": "1fcb34d5d942686995a209a27d6ead71bc55c57cf45bb909cf56f605df9d6f80",
+      "claimed": "1fcb34d5d942686995a209a27d6ead71bc55c57cf45bb909cf56f605df9d6f80"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\canonical-neutral-controls\\preview\\three-quarter-view-assumed.png",
+      "bytes": 837032,
+      "sha256": "0afb58e07955eea98758fbddab245a02c855b5f9ee17cc414efc4359b8038bbe",
+      "claimed": "0afb58e07955eea98758fbddab245a02c855b5f9ee17cc414efc4359b8038bbe"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\canonical-neutral-controls\\producer-visual-review.json",
+      "bytes": 2742,
+      "sha256": "c43dc9fe990abad734943ba555ad4dde2ec492302e7d41db696dc2d008ae8f98",
+      "claimed": "c43dc9fe990abad734943ba555ad4dde2ec492302e7d41db696dc2d008ae8f98"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\canonical-neutral-controls\\repack.log",
+      "bytes": 623,
+      "sha256": "f9226ca3f81c89d2327c12971316dd269ee82f892eda0df5afe936354b7310e8",
+      "claimed": "f9226ca3f81c89d2327c12971316dd269ee82f892eda0df5afe936354b7310e8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\canonical-neutral-controls\\repack.vibe",
+      "bytes": 2520,
+      "sha256": "c5a320ad80e6c11b7a13d4efa72b69cd589c516f7571f1cd85c7913feb993f73",
+      "claimed": "c5a320ad80e6c11b7a13d4efa72b69cd589c516f7571f1cd85c7913feb993f73"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\canonical-neutral-controls\\semantic-parity.json",
+      "bytes": 413167,
+      "sha256": "4cd37f496d4d26148b9b50ea55938e68b6681af4e5850b8890eeda7084211856",
+      "claimed": "4cd37f496d4d26148b9b50ea55938e68b6681af4e5850b8890eeda7084211856"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\canonical-neutral-controls\\species.md",
+      "bytes": 1671,
+      "sha256": "993a6b6232bd33dbe6813e61cb2ffa090d9fdf71aba1bfc82a3c801bc73d8ea8",
+      "claimed": "993a6b6232bd33dbe6813e61cb2ffa090d9fdf71aba1bfc82a3c801bc73d8ea8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\canonical-neutral-controls\\strict\\adult-maxillary-and-mandibular-dental-arches-periodontal-ligament-and-pulp-chambers-skl2.hmc",
+      "bytes": 13865241,
+      "sha256": "e3ea1c0ac5f4a23fdf9a7c06094d80f7bdc385b835dbfe7a4e86cadd9350e149",
+      "claimed": "e3ea1c0ac5f4a23fdf9a7c06094d80f7bdc385b835dbfe7a4e86cadd9350e149"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\native-a\\identify\\ontology-readback.json",
+      "bytes": 2707,
+      "sha256": "a8051ef7470305b001406b27ac7d9ba1da8ad1d34fa946514dbe3a776c6e4f02",
+      "claimed": "a8051ef7470305b001406b27ac7d9ba1da8ad1d34fa946514dbe3a776c6e4f02"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\native-b\\geometry\\export\\anatomy.10d",
+      "bytes": 491072,
+      "sha256": "0917369ac1b7fa81920f3f7e3c2ef421a8de350837676d6075aeb6a1b83dbefe",
+      "claimed": "0917369ac1b7fa81920f3f7e3c2ef421a8de350837676d6075aeb6a1b83dbefe"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\native-b\\geometry\\pulp-cast-views\\front-view-assumed.png",
+      "bytes": 147928,
+      "sha256": "bfabf00bd0bd5c28305c14c3b797d15217a8b61611c87567f3c6da90f89f1459",
+      "claimed": "bfabf00bd0bd5c28305c14c3b797d15217a8b61611c87567f3c6da90f89f1459"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\native-b\\geometry\\pulp-cast-views\\index.html",
+      "bytes": 668538,
+      "sha256": "885429bbd4a42a894c589ee27f7e03205ef1a5385c31e8fd83fad007ae5add09",
+      "claimed": "885429bbd4a42a894c589ee27f7e03205ef1a5385c31e8fd83fad007ae5add09"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\native-b\\geometry\\pulp-cast-views\\review-receipt.json",
+      "bytes": 3686,
+      "sha256": "98edece4178c1249e865bdc7c5c22db2760a0ea53e08bbd784521b7de6e42e4b",
+      "claimed": "98edece4178c1249e865bdc7c5c22db2760a0ea53e08bbd784521b7de6e42e4b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\native-b\\geometry\\pulp-cast-views\\side-view-assumed.png",
+      "bytes": 156839,
+      "sha256": "c0a1542c4287738e50bcb16825be06646d2c7a7e0f8d36f6071123f76561c5e6",
+      "claimed": "c0a1542c4287738e50bcb16825be06646d2c7a7e0f8d36f6071123f76561c5e6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\native-b\\geometry\\pulp-cast-views\\three-quarter-view-assumed.png",
+      "bytes": 179781,
+      "sha256": "0eaa4bdc62de933d7639041a729bdcc690a0d1f977396505a2886ead30c345ee",
+      "claimed": "0eaa4bdc62de933d7639041a729bdcc690a0d1f977396505a2886ead30c345ee"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\native-b\\geometry\\registered-apical-approach.json",
+      "bytes": 27930,
+      "sha256": "92de7d45b34a6ce1e0d3e522cb9360cce952bda42f8623c4859d4fe003b31608",
+      "claimed": "92de7d45b34a6ce1e0d3e522cb9360cce952bda42f8623c4859d4fe003b31608"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\native-b\\geometry\\registered-clearance.json",
+      "bytes": 13356,
+      "sha256": "c7d4c7555a2e07b797573b3004d3ab9ec501d293766ac69c3ced8fc765f2f17b",
+      "claimed": "c7d4c7555a2e07b797573b3004d3ab9ec501d293766ac69c3ced8fc765f2f17b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\native-b\\geometry\\tooth-root-collar-dissection-views\\front-view-assumed.png",
+      "bytes": 146083,
+      "sha256": "718d4c5848e7c5cb7e3e7e331b622e714a6395a579d94f3b0604e3aa3ffdbb99",
+      "claimed": "718d4c5848e7c5cb7e3e7e331b622e714a6395a579d94f3b0604e3aa3ffdbb99"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\native-b\\geometry\\tooth-root-collar-dissection-views\\index.html",
+      "bytes": 627022,
+      "sha256": "9808cc6f1f09e4c4caac325ed474af191c1064df40944aed0b7da9a94b1eb919",
+      "claimed": "9808cc6f1f09e4c4caac325ed474af191c1064df40944aed0b7da9a94b1eb919"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\native-b\\geometry\\tooth-root-collar-dissection-views\\review-receipt.json",
+      "bytes": 3773,
+      "sha256": "b970c6ab40450e70b32a54757ab57d9178d7f4b8b67de80896451a73a4fd1ee2",
+      "claimed": "b970c6ab40450e70b32a54757ab57d9178d7f4b8b67de80896451a73a4fd1ee2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\native-b\\geometry\\tooth-root-collar-dissection-views\\side-view-assumed.png",
+      "bytes": 144494,
+      "sha256": "a49e93678934bb6fadd2cabcca0460972b88f32a81b80d7b6a031a4a4ab142a5",
+      "claimed": "a49e93678934bb6fadd2cabcca0460972b88f32a81b80d7b6a031a4a4ab142a5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\native-b\\geometry\\tooth-root-collar-dissection-views\\three-quarter-view-assumed.png",
+      "bytes": 162724,
+      "sha256": "d3abc9b534a72c778c313366293a20b6370e17db27939b1734193de4c658be8d",
+      "claimed": "d3abc9b534a72c778c313366293a20b6370e17db27939b1734193de4c658be8d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\native-b\\geometry\\topology.json",
+      "bytes": 31728,
+      "sha256": "5df30ca79c3a49c5ee906aa7cd355bb59f6c8211fff249c57e30e418d9598fba",
+      "claimed": "5df30ca79c3a49c5ee906aa7cd355bb59f6c8211fff249c57e30e418d9598fba"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\native-b\\mesh-registered-signed-paths.json",
+      "bytes": 283532,
+      "sha256": "c73409bb11120f016c75ae8aeef9f9b28977ac7c98a0be68f81d61ff534ef7aa",
+      "claimed": "c73409bb11120f016c75ae8aeef9f9b28977ac7c98a0be68f81d61ff534ef7aa"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\native-b\\morphology-controls\\export\\section-controls\\panoramic-coronal-arch.10d",
+      "bytes": 350976,
+      "sha256": "0aac849b9330fdd199646f2578dc3c6b6ba134d0bfe99c1a48d00d79440d2544",
+      "claimed": "0aac849b9330fdd199646f2578dc3c6b6ba134d0bfe99c1a48d00d79440d2544"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\native-b\\morphology-controls\\export\\section-controls\\sagittal-incisor-molar.10d",
+      "bytes": 237952,
+      "sha256": "7ac95bf016281106c49f4f21fba9110c698ad41139ad56744cb46450a5f973a3",
+      "claimed": "7ac95bf016281106c49f4f21fba9110c698ad41139ad56744cb46450a5f973a3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\native-b\\morphology-controls\\panoramic-coronal-arch-views\\front-view-assumed.png",
+      "bytes": 677602,
+      "sha256": "6da678c169a4cc2db4cfedd006fec17f4fb2988de20cb25a565536fcd9072481",
+      "claimed": "6da678c169a4cc2db4cfedd006fec17f4fb2988de20cb25a565536fcd9072481"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\native-b\\morphology-controls\\panoramic-coronal-arch-views\\side-view-assumed.png",
+      "bytes": 487842,
+      "sha256": "b1ab21ed8e28baf9fb189ae40216bfc0fc8181861c7e0035c57c8f956ca00086",
+      "claimed": "b1ab21ed8e28baf9fb189ae40216bfc0fc8181861c7e0035c57c8f956ca00086"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\native-b\\morphology-controls\\panoramic-coronal-arch-views\\three-quarter-view-assumed.png",
+      "bytes": 762039,
+      "sha256": "c6112dbc4c78558327c03f193c82d874666abb36b8671c3d735db4b2e01ef2bf",
+      "claimed": "c6112dbc4c78558327c03f193c82d874666abb36b8671c3d735db4b2e01ef2bf"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\native-b\\morphology-controls\\sagittal-incisor-molar-views\\front-view-assumed.png",
+      "bytes": 524659,
+      "sha256": "27d442d15d06c08fe0ec6de5cab58ff7b2c702f595abf6b77f06b7bc9f3fba7a",
+      "claimed": "27d442d15d06c08fe0ec6de5cab58ff7b2c702f595abf6b77f06b7bc9f3fba7a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\native-b\\morphology-controls\\sagittal-incisor-molar-views\\side-view-assumed.png",
+      "bytes": 644368,
+      "sha256": "e8902362d09713e6f53e2804a3ad92e5b125b6ad69d22706b0622d45c3bca741",
+      "claimed": "e8902362d09713e6f53e2804a3ad92e5b125b6ad69d22706b0622d45c3bca741"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\native-b\\morphology-controls\\sagittal-incisor-molar-views\\three-quarter-view-assumed.png",
+      "bytes": 793811,
+      "sha256": "60038e84df4b563b8bfddbdbed26a402393ed35f59ec674944eb92402dac6d7e",
+      "claimed": "60038e84df4b563b8bfddbdbed26a402393ed35f59ec674944eb92402dac6d7e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\native-b\\morphology-controls\\source.vibe",
+      "bytes": 510571,
+      "sha256": "adf46e507fc3eb385ba8de648064d6f1aeb73962961409d4d6dea03394830c63",
+      "claimed": "adf46e507fc3eb385ba8de648064d6f1aeb73962961409d4d6dea03394830c63"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\native-b\\native-identity-and-registration.json",
+      "bytes": 4639,
+      "sha256": "d85e1f8803a800ff5d6704e5f29c1e09a18914a72100330f768270158fb830d4",
+      "claimed": "d85e1f8803a800ff5d6704e5f29c1e09a18914a72100330f768270158fb830d4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\native-b\\paired-fields.json",
+      "bytes": 1603,
+      "sha256": "f8d3feff5c962614b7d33519dcd8f3f8eae74f887721fde0f0812faf38c60be3",
+      "claimed": "f8d3feff5c962614b7d33519dcd8f3f8eae74f887721fde0f0812faf38c60be3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\native-b\\primary\\export\\adult-maxillary-and-mandibular-dental-arches-periodontal-ligament-and-pulp-chambers-skl2.10d",
+      "bytes": 953920,
+      "sha256": "683bb990df64771e0ec2d5968702480e9c1555fe88a968475aa7c7d26c0efbcf",
+      "claimed": "683bb990df64771e0ec2d5968702480e9c1555fe88a968475aa7c7d26c0efbcf"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\native-b\\primary\\export\\adult-maxillary-and-mandibular-dental-arches-periodontal-ligament-and-pulp-chambers-skl2.sdfb",
+      "bytes": 458560,
+      "sha256": "12ea3867de429ad1d742590242dc09210d1b62c4cf66155fc570ecd00c4a8177",
+      "claimed": "12ea3867de429ad1d742590242dc09210d1b62c4cf66155fc570ecd00c4a8177"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\native-b\\primary\\source.vibe",
+      "bytes": 513054,
+      "sha256": "0072ba6fb9aaf2dc753616055aba6072456fabb094a8b18e84e85272934d0fce",
+      "claimed": "0072ba6fb9aaf2dc753616055aba6072456fabb094a8b18e84e85272934d0fce"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\native-b\\radicular\\export\\whole-arch-radicular-field.10d",
+      "bytes": 950720,
+      "sha256": "21588210b3f38d360997eb7e812c095f505fd0da5e5911a893b61ec7d0db3a10",
+      "claimed": "21588210b3f38d360997eb7e812c095f505fd0da5e5911a893b61ec7d0db3a10"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\native-b\\radicular\\export\\whole-arch-radicular-field.sdfb",
+      "bytes": 458560,
+      "sha256": "9ed6b48be42adaca11a9779efafff8c7f547183ff57c4a3fa40ee4273a75d61e",
+      "claimed": "9ed6b48be42adaca11a9779efafff8c7f547183ff57c4a3fa40ee4273a75d61e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\native-b\\radicular\\source.vibe",
+      "bytes": 510253,
+      "sha256": "5dd7cadb76a46adcf02ecbd0697c5d301ff80ae3926430445c5bdfdf7ebbcc10",
+      "claimed": "5dd7cadb76a46adcf02ecbd0697c5d301ff80ae3926430445c5bdfdf7ebbcc10"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\native-b\\scored-native-cuts\\export\\sections\\axial-proximal-radicular-canals.json",
+      "bytes": 1254,
+      "sha256": "873b13099a17e36a60d3290b750af8ca0f0efac7d546869188d1ac182372ab48",
+      "claimed": "873b13099a17e36a60d3290b750af8ca0f0efac7d546869188d1ac182372ab48"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\native-b\\scored-native-cuts\\export\\sections\\axial-pulp-chambers.json",
+      "bytes": 1255,
+      "sha256": "1d4ff51d37997cc747e39d43b04827414f3f105ba36c85f6d6ce1c7211561629",
+      "claimed": "1d4ff51d37997cc747e39d43b04827414f3f105ba36c85f6d6ce1c7211561629"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\native-b\\scored-native-cuts\\source.vibe",
+      "bytes": 615,
+      "sha256": "90d9f31a1587da8cf57787c33204dde2c0c884cea4013b38a670a66f68f84541",
+      "claimed": "90d9f31a1587da8cf57787c33204dde2c0c884cea4013b38a670a66f68f84541"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\native-b\\selected-section-audit-neutral-controls.json",
+      "bytes": 48542,
+      "sha256": "72c65c32285f4428263ea78da9312815096f5fac74d377f392babc86a7e21b95",
+      "claimed": "72c65c32285f4428263ea78da9312815096f5fac74d377f392babc86a7e21b95"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\native-b\\signed-route-audit.json",
+      "bytes": 208919,
+      "sha256": "50625a1bd4e71177b3134d0a484673fd926546016f9249ec401a0e9822e214d5",
+      "claimed": "50625a1bd4e71177b3134d0a484673fd926546016f9249ec401a0e9822e214d5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\native-c\\refinement-limit.json",
+      "bytes": 1038,
+      "sha256": "871c80688f9e2bcfd9f77de4c6365137d27d0c1420a63318e69f0cc204fd9a5f",
+      "claimed": "871c80688f9e2bcfd9f77de4c6365137d27d0c1420a63318e69f0cc204fd9a5f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\neutral_controls.py",
+      "bytes": 2630,
+      "sha256": "e6ccc5768bcdc26d0b8a2252c91becff27931ff79865095cf6fd04c90fb8583d",
+      "claimed": "e6ccc5768bcdc26d0b8a2252c91becff27931ff79865095cf6fd04c90fb8583d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\selection.json",
+      "bytes": 11867,
+      "sha256": "2ffe25478edfc97fadf5db3dae78d97831bbcd3c344bbc5508a0d424e6c82da6",
+      "claimed": "2ffe25478edfc97fadf5db3dae78d97831bbcd3c344bbc5508a0d424e6c82da6"
+    }
+  ],
+  "discovered": [
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\canonical\\adult-maxillary-and-mandibular-dental-arches-periodontal-ligament-and-pulp-chambers-skl2.hmc",
+      "bytes": 11650935,
+      "sha256": "32c2911754e91dd2b85c3c9aeee538018005af78071d07b82411ca4d33ae6786"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\native-d\\geometry\\source-leaf.hmc",
+      "bytes": 1202905,
+      "sha256": "daf1a700653f30f7b5bd7f1d4ad34bae396d8d038d6b90f5f18afdcdf882684e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\native-b\\geometry\\source-leaf.hmc",
+      "bytes": 1743573,
+      "sha256": "0cebb2054bef78439a869b45c3ac6c883c6ee6d24128247ee3b7c89e057602a1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\native-b\\morphology-controls\\source-leaf.hmc",
+      "bytes": 1120347,
+      "sha256": "f778c08de6ba14dbcc07363cbbfbaaa913825cf42b745bb77a054861732d317b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\native-b\\native-trials\\cutaways.hmc",
+      "bytes": 1958469,
+      "sha256": "caffa48829212cc3d251de7f1811ab4b8539a72968fa648ce238982e0b44153c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\native-b\\primary\\source-leaf.hmc",
+      "bytes": 2894247,
+      "sha256": "16127f9b1cc03f21f1e515bac665de595cf7bd38f7a149e81014bbf245ff9d5d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\native-b\\radicular\\source-leaf.hmc",
+      "bytes": 1939026,
+      "sha256": "c851c65b639eae6255297ca0e464c65f2d19957a0e8dd5d5ddbc00b4efb0bb46"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\native-b\\scored-native-cuts\\cutaways.hmc",
+      "bytes": 1936010,
+      "sha256": "c954dd14ff1b64a58cc6391d06ed7cecd61a63397775afedcfe7a61eba1f9d42"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\native-a\\geometry\\source-leaf.hmc",
+      "bytes": 1710810,
+      "sha256": "b8b15f050e0b9629c71ce1b169cbc9b5a9ca421be57b2cadb10eecd3f7f2f36a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\native-a\\native-trials\\cutaways.hmc",
+      "bytes": 1976797,
+      "sha256": "4578d246a8cf4e47edc1be34b661184be29dfe680eb390535ed07f3a5c37abc2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\native-a\\primary\\source-leaf.hmc",
+      "bytes": 2877874,
+      "sha256": "46f5ecc6661ede49e46526ff2d09143fc5cffe2d16bd778ef1078a4dac8f3d50"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\native-a\\radicular\\source-leaf.hmc",
+      "bytes": 1922648,
+      "sha256": "aad92e782e843e424146441d819f922d385098d6e8bc6382d9ec086213ee1339"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\native-a\\release-diagnostic\\adult-maxillary-and-mandibular-dental-arches-periodontal-ligament-and-pulp-chambers-skl2.hmc",
+      "bytes": 11395507,
+      "sha256": "12d6b390a1142bb32b19673550acc904db9b25e482eed092fa62574d75e953e2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\native-a\\release-diagnostic\\strict\\adult-maxillary-and-mandibular-dental-arches-periodontal-ligament-and-pulp-chambers-skl2.hmc",
+      "bytes": 11395507,
+      "sha256": "12d6b390a1142bb32b19673550acc904db9b25e482eed092fa62574d75e953e2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\canonical\\strict\\adult-maxillary-and-mandibular-dental-arches-periodontal-ligament-and-pulp-chambers-skl2.hmc",
+      "bytes": 11650935,
+      "sha256": "32c2911754e91dd2b85c3c9aeee538018005af78071d07b82411ca4d33ae6786"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\native-d\\geometry\\export\\anatomy.10d",
+      "bytes": 270592,
+      "sha256": "0f5b99a7ea9ff0e4347305bee1c7e312db1ba64d5601b11b86781e888aac6a18"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\native-d\\geometry\\export\\pulp-cast.10d",
+      "bytes": 276352,
+      "sha256": "c1112a188eedb1c5130ee9eaba37ae67085d876485fe7716c12f92a1c86c86e0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\native-d\\geometry\\export\\tooth-root-collar-dissection.10d",
+      "bytes": 119040,
+      "sha256": "c948e423937469c4dffe828f1331ef8491181071a43d68e05470ced8f5875508"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\native-b\\primary\\export\\whole-arch-pre-rig.10d",
+      "bytes": 950720,
+      "sha256": "b6ccc65f273c520fc289717fef069836f062815809cc38061e71ecc40fb4a40c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\native-b\\geometry\\export\\pulp-cast.10d",
+      "bytes": 525184,
+      "sha256": "c627141560347b72cd76683869035d6a31907c03ebd70d451c82b345e6e87082"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\native-b\\geometry\\export\\tooth-root-collar-dissection.10d",
+      "bytes": 192768,
+      "sha256": "f43b89a55cf3063a90eed1c402639fc6836828a6e75b95d7c04df7fd6695bfb1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\native-a\\release-diagnostic\\export\\adult-maxillary-and-mandibular-dental-arches-periodontal-ligament-and-pulp-chambers-skl2.10d",
+      "bytes": 951552,
+      "sha256": "a53ef4e335a36dee2f556ac37db5d64cb529b4410eb2f64995bb8ab9eff8af24"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\native-a\\release-diagnostic\\strict\\export\\adult-maxillary-and-mandibular-dental-arches-periodontal-ligament-and-pulp-chambers-skl2.10d",
+      "bytes": 951552,
+      "sha256": "a53ef4e335a36dee2f556ac37db5d64cb529b4410eb2f64995bb8ab9eff8af24"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\native-a\\release-diagnostic\\strict\\export\\retained\\whole-arch-radicular-field.10d",
+      "bytes": 948352,
+      "sha256": "f6d9c302f16ad6e1e9c7933c36909faec778823cc2254f26d1289e72e7bf4d5e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\native-a\\release-diagnostic\\strict\\export\\supplement\\pulp-cast.10d",
+      "bytes": 519040,
+      "sha256": "4455f14b190d75e06173b8d47cc9f02ee37ca49455a829ab9cd6f4faca99e77a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\native-a\\release-diagnostic\\strict\\export\\supplement\\tooth-root-collar-dissection.10d",
+      "bytes": 181248,
+      "sha256": "81116873ab12ea4dd4ccd1bec0a54aefe6e3c90051ef7f3bce15597b7cd7f957"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\native-a\\release-diagnostic\\export\\retained\\whole-arch-radicular-field.10d",
+      "bytes": 948352,
+      "sha256": "f6d9c302f16ad6e1e9c7933c36909faec778823cc2254f26d1289e72e7bf4d5e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\native-a\\release-diagnostic\\export\\supplement\\pulp-cast.10d",
+      "bytes": 519040,
+      "sha256": "4455f14b190d75e06173b8d47cc9f02ee37ca49455a829ab9cd6f4faca99e77a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\native-a\\release-diagnostic\\export\\supplement\\tooth-root-collar-dissection.10d",
+      "bytes": 181248,
+      "sha256": "81116873ab12ea4dd4ccd1bec0a54aefe6e3c90051ef7f3bce15597b7cd7f957"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\native-a\\radicular\\export\\whole-arch-radicular-field.10d",
+      "bytes": 948352,
+      "sha256": "f6d9c302f16ad6e1e9c7933c36909faec778823cc2254f26d1289e72e7bf4d5e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\native-a\\primary\\export\\adult-maxillary-and-mandibular-dental-arches-periodontal-ligament-and-pulp-chambers-skl2.10d",
+      "bytes": 951552,
+      "sha256": "a53ef4e335a36dee2f556ac37db5d64cb529b4410eb2f64995bb8ab9eff8af24"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\native-a\\primary\\export\\whole-arch-pre-rig.10d",
+      "bytes": 948352,
+      "sha256": "70392e62459bf45c8593e2624fc9cba8177528ebcc675cfac438a40dfd73d656"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\native-a\\geometry\\export\\anatomy.10d",
+      "bytes": 488704,
+      "sha256": "e0055443812a6be4e653187c96353f61ca68bf60b207418e3db85f21b484bcf7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\native-a\\geometry\\export\\pulp-cast.10d",
+      "bytes": 519040,
+      "sha256": "4455f14b190d75e06173b8d47cc9f02ee37ca49455a829ab9cd6f4faca99e77a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\native-a\\geometry\\export\\tooth-root-collar-dissection.10d",
+      "bytes": 181248,
+      "sha256": "81116873ab12ea4dd4ccd1bec0a54aefe6e3c90051ef7f3bce15597b7cd7f957"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\canonical-neutral-controls\\strict\\export\\adult-maxillary-and-mandibular-dental-arches-periodontal-ligament-and-pulp-chambers-skl2.10d",
+      "bytes": 953920,
+      "sha256": "683bb990df64771e0ec2d5968702480e9c1555fe88a968475aa7c7d26c0efbcf"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\canonical-neutral-controls\\strict\\export\\retained\\whole-arch-radicular-field.10d",
+      "bytes": 950720,
+      "sha256": "21588210b3f38d360997eb7e812c095f505fd0da5e5911a893b61ec7d0db3a10"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\canonical-neutral-controls\\strict\\export\\section-controls\\panoramic-coronal-arch.10d",
+      "bytes": 350976,
+      "sha256": "0aac849b9330fdd199646f2578dc3c6b6ba134d0bfe99c1a48d00d79440d2544"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\canonical-neutral-controls\\strict\\export\\section-controls\\sagittal-incisor-molar.10d",
+      "bytes": 237952,
+      "sha256": "7ac95bf016281106c49f4f21fba9110c698ad41139ad56744cb46450a5f973a3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\canonical-neutral-controls\\strict\\export\\supplement\\pulp-cast.10d",
+      "bytes": 525184,
+      "sha256": "c627141560347b72cd76683869035d6a31907c03ebd70d451c82b345e6e87082"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\canonical-neutral-controls\\strict\\export\\supplement\\tooth-root-collar-dissection.10d",
+      "bytes": 192768,
+      "sha256": "f43b89a55cf3063a90eed1c402639fc6836828a6e75b95d7c04df7fd6695bfb1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\canonical\\export\\adult-maxillary-and-mandibular-dental-arches-periodontal-ligament-and-pulp-chambers-skl2.10d",
+      "bytes": 953920,
+      "sha256": "683bb990df64771e0ec2d5968702480e9c1555fe88a968475aa7c7d26c0efbcf"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\canonical\\strict\\export\\adult-maxillary-and-mandibular-dental-arches-periodontal-ligament-and-pulp-chambers-skl2.10d",
+      "bytes": 953920,
+      "sha256": "683bb990df64771e0ec2d5968702480e9c1555fe88a968475aa7c7d26c0efbcf"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\canonical\\strict\\export\\retained\\whole-arch-radicular-field.10d",
+      "bytes": 950720,
+      "sha256": "21588210b3f38d360997eb7e812c095f505fd0da5e5911a893b61ec7d0db3a10"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\canonical\\strict\\export\\supplement\\pulp-cast.10d",
+      "bytes": 525184,
+      "sha256": "c627141560347b72cd76683869035d6a31907c03ebd70d451c82b345e6e87082"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\canonical\\strict\\export\\supplement\\tooth-root-collar-dissection.10d",
+      "bytes": 192768,
+      "sha256": "f43b89a55cf3063a90eed1c402639fc6836828a6e75b95d7c04df7fd6695bfb1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\canonical\\export\\retained\\whole-arch-radicular-field.10d",
+      "bytes": 950720,
+      "sha256": "21588210b3f38d360997eb7e812c095f505fd0da5e5911a893b61ec7d0db3a10"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\canonical\\export\\supplement\\pulp-cast.10d",
+      "bytes": 525184,
+      "sha256": "c627141560347b72cd76683869035d6a31907c03ebd70d451c82b345e6e87082"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\canonical\\export\\supplement\\tooth-root-collar-dissection.10d",
+      "bytes": 192768,
+      "sha256": "f43b89a55cf3063a90eed1c402639fc6836828a6e75b95d7c04df7fd6695bfb1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\canonical\\adult-maxillary-and-mandibular-dental-arches-periodontal-ligament-and-pulp-chambers-skl2.q42",
+      "bytes": 13980,
+      "sha256": "b299a82a348ab964295821f30520520bb73e0818fb1ef9477f2bc9f18f5ed47e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\canonical\\element.q42",
+      "bytes": 13980,
+      "sha256": "b123d6483e005a49770715ce99c4779464ab69ec9634164f3a179a66d5d6788d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\semantic-diagnostic\\adult-maxillary-and-mandibular-dental-arches-periodontal-ligament-and-pulp-chambers-skl2.q42",
+      "bytes": 10227,
+      "sha256": "445f815602bf6750b68532f74c0fe78b172b97296cb324496e26700fac8d47d3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\semantic-diagnostic\\element.q42",
+      "bytes": 10227,
+      "sha256": "bca8e70a280acb05f76956278ee3fedcdfbeee5860938a6eb453c0ceb57266ec"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\native-a\\release-diagnostic\\adult-maxillary-and-mandibular-dental-arches-periodontal-ligament-and-pulp-chambers-skl2.q42",
+      "bytes": 13609,
+      "sha256": "1a6e4eb5595fe02f091d2379a2443e655040fd56dc61e969dfc38ead0f4486f8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\native-a\\release-diagnostic\\element.q42",
+      "bytes": 13609,
+      "sha256": "bbc61115fe6df28401f4822f57adb2826e9a4fd634415b7a104d395337d5a1b9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\native-a\\release-diagnostic\\strict\\export\\semantics\\adult-maxillary-and-mandibular-dental-arches-periodontal-ligament-and-pulp-chambers-skl2.q42",
+      "bytes": 13609,
+      "sha256": "1a6e4eb5595fe02f091d2379a2443e655040fd56dc61e969dfc38ead0f4486f8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\native-a\\release-diagnostic\\strict\\export\\semantics\\element.q42",
+      "bytes": 13609,
+      "sha256": "bbc61115fe6df28401f4822f57adb2826e9a4fd634415b7a104d395337d5a1b9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\native-a\\release-diagnostic\\export\\semantics\\adult-maxillary-and-mandibular-dental-arches-periodontal-ligament-and-pulp-chambers-skl2.q42",
+      "bytes": 13609,
+      "sha256": "1a6e4eb5595fe02f091d2379a2443e655040fd56dc61e969dfc38ead0f4486f8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\native-a\\release-diagnostic\\export\\semantics\\element.q42",
+      "bytes": 13609,
+      "sha256": "bbc61115fe6df28401f4822f57adb2826e9a4fd634415b7a104d395337d5a1b9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\canonical-neutral-controls\\strict\\export\\semantics\\adult-maxillary-and-mandibular-dental-arches-periodontal-ligament-and-pulp-chambers-skl2.q42",
+      "bytes": 14162,
+      "sha256": "a69e8d0238de432ca98e4a88ef82604078edcabe5a8e79b7bd0e19bdd128ce3a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\canonical-neutral-controls\\strict\\export\\semantics\\element.q42",
+      "bytes": 14162,
+      "sha256": "d92988c1bea46ff2cfabfd44ecfe1473a2ffb9dba5bc890d6a6e8d4b38266813"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\canonical\\strict\\export\\semantics\\adult-maxillary-and-mandibular-dental-arches-periodontal-ligament-and-pulp-chambers-skl2.q42",
+      "bytes": 13980,
+      "sha256": "b299a82a348ab964295821f30520520bb73e0818fb1ef9477f2bc9f18f5ed47e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\canonical\\strict\\export\\semantics\\element.q42",
+      "bytes": 13980,
+      "sha256": "b123d6483e005a49770715ce99c4779464ab69ec9634164f3a179a66d5d6788d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\canonical\\export\\semantics\\adult-maxillary-and-mandibular-dental-arches-periodontal-ligament-and-pulp-chambers-skl2.q42",
+      "bytes": 13980,
+      "sha256": "b299a82a348ab964295821f30520520bb73e0818fb1ef9477f2bc9f18f5ed47e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\canonical\\export\\semantics\\element.q42",
+      "bytes": 13980,
+      "sha256": "b123d6483e005a49770715ce99c4779464ab69ec9634164f3a179a66d5d6788d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\native-b\\native-trials\\export\\section-controls\\panoramic-coronal-arch.json",
+      "bytes": 1252,
+      "sha256": "b0ca0782691394fb7c89bb7d449f0705d7a2119a45f649a7258d24a7bc681d45"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\native-a\\release-diagnostic\\strict\\export\\section-controls\\panoramic-coronal-arch.json",
+      "bytes": 1252,
+      "sha256": "c39e17b3bcd92b7b30482eb2c04870f29a71a27a405979b3ae860935b8b610de"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\native-a\\release-diagnostic\\export\\section-controls\\panoramic-coronal-arch.json",
+      "bytes": 1252,
+      "sha256": "c39e17b3bcd92b7b30482eb2c04870f29a71a27a405979b3ae860935b8b610de"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\native-a\\native-trials\\export\\section-controls\\panoramic-coronal-arch.json",
+      "bytes": 1252,
+      "sha256": "c39e17b3bcd92b7b30482eb2c04870f29a71a27a405979b3ae860935b8b610de"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\canonical\\strict\\export\\section-controls\\panoramic-coronal-arch.json",
+      "bytes": 1252,
+      "sha256": "b0ca0782691394fb7c89bb7d449f0705d7a2119a45f649a7258d24a7bc681d45"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3\\canonical\\export\\section-controls\\panoramic-coronal-arch.json",
+      "bytes": 1252,
+      "sha256": "b0ca0782691394fb7c89bb7d449f0705d7a2119a45f649a7258d24a7bc681d45"
+    }
+  ],
+  "mismatches": [],
+  "verdict": "MATCH",
+  "copyright": "Copyright (c) 2026 Timothy Charles Holborn",
+  "license": "CC BY-NC-ND 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+}

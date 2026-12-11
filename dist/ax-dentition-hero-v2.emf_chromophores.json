@@ -1,0 +1,38 @@
+{
+  "schema": "humancentrichealth.emf-chromophore-fit/v4",
+  "slug": "hand_and_foot_skeleton",
+  "tissue_profile": "skeletal",
+  "surface_rgba_textures_stored": 0,
+  "emf_field_kind": "0x0100",
+  "spectral_domain_nm": [
+    380.0,
+    780.0
+  ],
+  "observed_d65_reference_stats": {
+    "mean_srgb_for_jakob_uplift_only": [
+      0.7026,
+      0.6398,
+      0.541
+    ],
+    "p10_srgb": [
+      0.4863,
+      0.4,
+      0.2902
+    ],
+    "p90_srgb": [
+      0.8824,
+      0.8431,
+      0.7647
+    ]
+  },
+  "chromophore_volume_fractions": {
+    "oxyhemoglobin_fraction": 0.1852,
+    "deoxyhemoglobin_fraction": 0.03,
+    "bilirubin_biliverdin_fraction": 0.0359,
+    "hydroxyapatite_mineral_fraction": 0.567,
+    "melanin_lipofuscin_fraction": 0.1041,
+    "water_collagen_scattering_fraction": 0.4212
+  },
+  "optical_ior": 1.56,
+  "subsurface_mean_free_path_mm": 0.85
+}

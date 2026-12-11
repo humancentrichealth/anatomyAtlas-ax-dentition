@@ -1,0 +1,9 @@
+{
+  "job": "AX-DENTITION",
+  "assetId": "urn:qualia:anatomy:medical-atlas:dental:adult-reference:adult-maxillary-and-mandibular-dental-arches-periodontal-ligament-and-pulp-chambers-skl2:r3",
+  "status": "reviewed-engineering-representative",
+  "clinicalRelease": "held-pending-qualified-review",
+  "scope": "Adult teaching dentition with 32 separately registered permanent tooth positions. Continuous native pulp chambers and single representative tapered canal profiles occupy all tooth positions. Eight discrete modeled periodontal collar witnesses and four alveolar cortex flanges preserve the occlusal teaching frame. Selected full-arch native sections independently identify 13 chamber sites and 11 proximal radicular sites. Native pick totals are 1388 coronal and 482 radicular triangles. The same-frame mesh-registered D14 witnesses independently test intraluminal station continuity.",
+  "openScope": "The 64 cubed full native field aliases physically separate tooth lumina to the external signed component in three dimensions. The signed paths are certified only where they stay inside each registered native lumen cast. The selected planar pick components are isolated within their own planes. Physiological and clinical patency and complete branching of premolar and molar root systems remain open. There is one representative main canal per tooth, with simplified posterior lobed external root envelopes. The model covers eight discrete periodontal collars and idealized cortex flanges. External and patient-specific validation remain open. The upper-left first-molar native mesh proves a continuous centerline through one real apical opening. The other 31 reference routes end at |Y|=16.5 mm finite modeling crops before their external apices at |Y|=19.2\u201322.2 mm. Subvoxel apical flow is not established by the whole-arch grid.",
+  "sourceWaveDir": "C:\\github\\synth\\production\\anatomy-wave71\\dental-arches-pulp-r3"
+}

@@ -1,0 +1,1708 @@
+{
+  "copyright": "Copyright (c) 2026 Timothy Charles Holborn",
+  "license": "CC BY-NC-ND 4.0",
+  "licenseIri": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "job": "AX-DENTITION",
+  "assetId": "urn:qualia:anatomy:medical-atlas:dental:adult-reference:adult-maxillary-and-mandibular-dental-arches-periodontal-ligament-and-pulp-chambers-skl2:r3",
+  "producer": "w71-p6-dental-arches-pulp-patency",
+  "scope": "Adult teaching dentition with 32 separately registered permanent tooth positions. Continuous native pulp chambers and single representative tapered canal profiles occupy all tooth positions. Eight discrete modeled periodontal collar witnesses and four alveolar cortex flanges preserve the occlusal teaching frame. Selected full-arch native sections independently identify 13 chamber sites and 11 proximal radicular sites. Native pick totals are 1388 coronal and 482 radicular triangles. The same-frame mesh-registered D14 witnesses independently test intraluminal station continuity.",
+  "openScope": "The 64 cubed full native field aliases physically separate tooth lumina to the external signed component in three dimensions. The signed paths are certified only where they stay inside each registered native lumen cast. The selected planar pick components are isolated within their own planes. Physiological and clinical patency and complete branching of premolar and molar root systems remain open. There is one representative main canal per tooth, with simplified posterior lobed external root envelopes. The model covers eight discrete periodontal collars and idealized cortex flanges. External and patient-specific validation remain open. The upper-left first-molar native mesh proves a continuous centerline through one real apical opening. The other 31 reference routes end at |Y|=16.5 mm finite modeling crops before their external apices at |Y|=19.2â€“22.2 mm. Subvoxel apical flow is not established by the whole-arch grid.",
+  "mode": "repaired",
+  "packageRoot": "C:/github/synth/production/anatomy-wave71/dental-arches-pulp-r3",
+  "title": "Adult maxillary and mandibular dental arches, periodontal ligament and pulp chambers",
+  "selectionSha256": "2ffe25478edfc97fadf5db3dae78d97831bbcd3c344bbc5508a0d424e6c82da6",
+  "artifactCount": 103,
+  "nativeSealer": {
+    "path": "C:/github/synth/target-prod/debug/synth.exe",
+    "sha256": "8f482ddbda9bf10644d927b88e6f6a25159f6f4ace2f8bcd087a06382a177e04",
+    "bytes": 80540672
+  },
+  "sections": [
+    {
+      "key": "axial-pulp-chambers",
+      "target": 0,
+      "roster": "axial-pulp-chambers",
+      "label": "Axial section through the maxillary coronal pulp chambers",
+      "plane": [
+        0.0,
+        1.0,
+        0.0,
+        -0.0052
+      ],
+      "wallIri": "urn:qualia:anatomy:medical-atlas:dental:adult-reference:adult-maxillary-and-mandibular-dental-arches-periodontal-ligament-and-pulp-chambers-skl2:r3#dental-and-alveolar-wall",
+      "lumenIri": "urn:qualia:anatomy:medical-atlas:dental:adult-reference:adult-maxillary-and-mandibular-dental-arches-periodontal-ligament-and-pulp-chambers-skl2:r3#coronal-pulp-chamber-lumen",
+      "leaf": {
+        "path": "C:/github/synth/production/anatomy-wave71/dental-arches-pulp-r3/native-b/primary/export/adult-maxillary-and-mandibular-dental-arches-periodontal-ligament-and-pulp-chambers-skl2.10d",
+        "sha256": "683bb990df64771e0ec2d5968702480e9c1555fe88a968475aa7c7d26c0efbcf",
+        "bytes": 953920
+      },
+      "field": {
+        "path": "C:/github/synth/production/anatomy-wave71/dental-arches-pulp-r3/native-b/primary/export/adult-maxillary-and-mandibular-dental-arches-periodontal-ligament-and-pulp-chambers-skl2.sdfb",
+        "sha256": "12ea3867de429ad1d742590242dc09210d1b62c4cf66155fc570ecd00c4a8177",
+        "bytes": 458560
+      },
+      "descriptor": {
+        "path": "C:/github/synth/production/anatomy-wave71/dental-arches-pulp-r3/native-b/scored-native-cuts/export/sections/axial-pulp-chambers.json",
+        "sha256": "1d4ff51d37997cc747e39d43b04827414f3f105ba36c85f6d6ce1c7211561629",
+        "bytes": 1255
+      },
+      "sectionVariant": "Exact axial reference",
+      "reason": "This axial level lies within the modeled coronal chambers and precedes the radicular portions of the tooth profiles.",
+      "angleDegrees": 0,
+      "nativeWallTriangles": 4236,
+      "nativeLumenTriangles": 1388,
+      "genuineLumenTriangles": 1388,
+      "sites": [
+        {
+          "triangles": 234,
+          "areaMm2": 26.33728022,
+          "seedsWallBinding": true,
+          "centroidMm": [
+            28.15516,
+            5.2,
+            -5.36015
+          ],
+          "boundsMm": [
+            [
+              25.12561,
+              5.2,
+              -8.36239
+            ],
+            [
+              31.84295,
+              5.2,
+              -2.10601
+            ]
+          ],
+          "toothIri": "urn:qualia:anatomy:medical-atlas:dental:adult-reference:adult-maxillary-and-mandibular-dental-arches-periodontal-ligament-and-pulp-chambers-skl2:r3#maxillary-left-tooth-6",
+          "meshContour": {
+            "centroidM": [
+              0.028100217814750212,
+              0.0052,
+              -0.005399987425593993
+            ],
+            "areaMm2": 25.762578096400002,
+            "boundsM": [
+              [
+                0.02510273,
+                0.0052,
+                -0.008387200000000001
+              ],
+              [
+                0.031097720000000002,
+                0.0052,
+                -0.00241301
+              ]
+            ]
+          },
+          "centroidSeparationMm": 0.06786504400631306,
+          "positiveMeshBoundSelectedRoot": true,
+          "positiveMeshBoundProximalRoot": true,
+          "positiveMeshBoundMidRoot": true,
+          "positiveMeshBoundFarModelledRoot": true,
+          "positiveMeshBoundApicalApproach": false
+        },
+        {
+          "triangles": 178,
+          "areaMm2": 20.29871931,
+          "seedsWallBinding": true,
+          "centroidMm": [
+            -29.82175,
+            5.2,
+            -16.17546
+          ],
+          "boundsMm": [
+            [
+              -32.65785,
+              5.2,
+              -18.98777
+            ],
+            [
+              -27.19199,
+              5.2,
+              -13.2574
+            ]
+          ],
+          "toothIri": "urn:qualia:anatomy:medical-atlas:dental:adult-reference:adult-maxillary-and-mandibular-dental-arches-periodontal-ligament-and-pulp-chambers-skl2:r3#maxillary-right-tooth-7",
+          "meshContour": {
+            "centroidM": [
+              -0.029799966548287565,
+              0.0052,
+              -0.016199961180408583
+            ],
+            "areaMm2": 20.32022096205,
+            "boundsM": [
+              [
+                -0.03249245,
+                0.0052,
+                -0.01889238
+              ],
+              [
+                -0.0271074,
+                0.0052,
+                -0.01350764
+              ]
+            ]
+          },
+          "centroidSeparationMm": 0.032784548340976265,
+          "positiveMeshBoundSelectedRoot": true,
+          "positiveMeshBoundProximalRoot": true,
+          "positiveMeshBoundMidRoot": true,
+          "positiveMeshBoundFarModelledRoot": true,
+          "positiveMeshBoundApicalApproach": false
+        },
+        {
+          "triangles": 178,
+          "areaMm2": 20.08911,
+          "seedsWallBinding": true,
+          "centroidMm": [
+            29.82187,
+            5.2,
+            -16.18656
+          ],
+          "boundsMm": [
+            [
+              27.19254,
+              5.2,
+              -18.97649
+            ],
+            [
+              32.60495,
+              5.2,
+              -13.42608
+            ]
+          ],
+          "toothIri": "urn:qualia:anatomy:medical-atlas:dental:adult-reference:adult-maxillary-and-mandibular-dental-arches-periodontal-ligament-and-pulp-chambers-skl2:r3#maxillary-left-tooth-7",
+          "meshContour": {
+            "centroidM": [
+              0.029799963464568147,
+              0.0052,
+              -0.016199957195223984
+            ],
+            "areaMm2": 20.320354070900002,
+            "boundsM": [
+              [
+                0.0271074,
+                0.0052,
+                -0.01889238
+              ],
+              [
+                0.03249245,
+                0.0052,
+                -0.01350764
+              ]
+            ]
+          },
+          "centroidSeparationMm": 0.025678417678989075,
+          "positiveMeshBoundSelectedRoot": true,
+          "positiveMeshBoundProximalRoot": true,
+          "positiveMeshBoundMidRoot": true,
+          "positiveMeshBoundFarModelledRoot": true,
+          "positiveMeshBoundApicalApproach": false
+        },
+        {
+          "triangles": 154,
+          "areaMm2": 18.44722485,
+          "seedsWallBinding": true,
+          "centroidMm": [
+            -31.3132,
+            5.2,
+            -26.99892
+          ],
+          "boundsMm": [
+            [
+              -33.86986,
+              5.2,
+              -29.46522
+            ],
+            [
+              -28.78008,
+              5.2,
+              -24.75364
+            ]
+          ],
+          "toothIri": "urn:qualia:anatomy:medical-atlas:dental:adult-reference:adult-maxillary-and-mandibular-dental-arches-periodontal-ligament-and-pulp-chambers-skl2:r3#maxillary-right-tooth-8",
+          "meshContour": {
+            "centroidM": [
+              -0.03129990174705883,
+              0.0052,
+              -0.027000061131855338
+            ],
+            "areaMm2": 18.7781845192,
+            "boundsM": [
+              [
+                -0.03386363,
+                0.0052,
+                -0.0295283
+              ],
+              [
+                -0.02874325,
+                0.0052,
+                -0.02474125
+              ]
+            ]
+          },
+          "centroidSeparationMm": 0.013347123779998527,
+          "positiveMeshBoundSelectedRoot": true,
+          "positiveMeshBoundProximalRoot": true,
+          "positiveMeshBoundMidRoot": true,
+          "positiveMeshBoundFarModelledRoot": true,
+          "positiveMeshBoundApicalApproach": false
+        },
+        {
+          "triangles": 158,
+          "areaMm2": 18.30292407,
+          "seedsWallBinding": true,
+          "centroidMm": [
+            31.33018,
+            5.2,
+            -26.98896
+          ],
+          "boundsMm": [
+            [
+              28.78062,
+              5.2,
+              -29.46522
+            ],
+            [
+              34.02157,
+              5.2,
+              -24.75364
+            ]
+          ],
+          "toothIri": "urn:qualia:anatomy:medical-atlas:dental:adult-reference:adult-maxillary-and-mandibular-dental-arches-periodontal-ligament-and-pulp-chambers-skl2:r3#maxillary-left-tooth-8",
+          "meshContour": {
+            "centroidM": [
+              0.03129991045348513,
+              0.0052,
+              -0.027000095566436264
+            ],
+            "areaMm2": 18.7782924993,
+            "boundsM": [
+              [
+                0.02874325,
+                0.0052,
+                -0.0295283
+              ],
+              [
+                0.03386363,
+                0.0052,
+                -0.02474125
+              ]
+            ]
+          },
+          "centroidSeparationMm": 0.03225284927060239,
+          "positiveMeshBoundSelectedRoot": true,
+          "positiveMeshBoundProximalRoot": true,
+          "positiveMeshBoundMidRoot": true,
+          "positiveMeshBoundFarModelledRoot": true,
+          "positiveMeshBoundApicalApproach": false
+        },
+        {
+          "triangles": 96,
+          "areaMm2": 8.34015939,
+          "seedsWallBinding": true,
+          "centroidMm": [
+            25.39977,
+            5.2,
+            3.71804
+          ],
+          "boundsMm": [
+            [
+              23.89312,
+              5.2,
+              1.87824
+            ],
+            [
+              26.91691,
+              5.2,
+              5.55013
+            ]
+          ],
+          "toothIri": "urn:qualia:anatomy:medical-atlas:dental:adult-reference:adult-maxillary-and-mandibular-dental-arches-periodontal-ligament-and-pulp-chambers-skl2:r3#maxillary-left-tooth-5",
+          "meshContour": {
+            "centroidM": [
+              0.02539988978221458,
+              0.0052,
+              0.0037000000737584617
+            ],
+            "areaMm2": 8.95594574695,
+            "boundsM": [
+              [
+                0.02385351,
+                0.0052,
+                0.00181475
+              ],
+              [
+                0.02694618,
+                0.0052,
+                0.0055852
+              ]
+            ]
+          },
+          "centroidSeparationMm": 0.018040323904494074,
+          "positiveMeshBoundSelectedRoot": true,
+          "positiveMeshBoundProximalRoot": true,
+          "positiveMeshBoundMidRoot": true,
+          "positiveMeshBoundFarModelledRoot": true,
+          "positiveMeshBoundApicalApproach": false
+        },
+        {
+          "triangles": 88,
+          "areaMm2": 7.86423509,
+          "seedsWallBinding": true,
+          "centroidMm": [
+            22.09403,
+            5.2,
+            10.38671
+          ],
+          "boundsMm": [
+            [
+              20.458,
+              5.2,
+              8.70426
+            ],
+            [
+              23.72699,
+              5.2,
+              12.09718
+            ]
+          ],
+          "toothIri": "urn:qualia:anatomy:medical-atlas:dental:adult-reference:adult-maxillary-and-mandibular-dental-arches-periodontal-ligament-and-pulp-chambers-skl2:r3#maxillary-left-tooth-4",
+          "meshContour": {
+            "centroidM": [
+              0.02210006290081462,
+              0.0052,
+              0.010400091010018408
+            ],
+            "areaMm2": 8.24922230285,
+            "boundsM": [
+              [
+                0.02054519,
+                0.0052,
+                0.00864411
+              ],
+              [
+                0.02365401,
+                0.0052,
+                0.01215583
+              ]
+            ]
+          },
+          "centroidSeparationMm": 0.014678123904361103,
+          "positiveMeshBoundSelectedRoot": true,
+          "positiveMeshBoundProximalRoot": true,
+          "positiveMeshBoundMidRoot": true,
+          "positiveMeshBoundFarModelledRoot": false,
+          "positiveMeshBoundApicalApproach": false
+        },
+        {
+          "triangles": 66,
+          "areaMm2": 6.43161128,
+          "seedsWallBinding": true,
+          "centroidMm": [
+            17.57254,
+            5.2,
+            15.90839
+          ],
+          "boundsMm": [
+            [
+              16.05175,
+              5.2,
+              14.56931
+            ],
+            [
+              19.0068,
+              5.2,
+              17.43699
+            ]
+          ],
+          "toothIri": "urn:qualia:anatomy:medical-atlas:dental:adult-reference:adult-maxillary-and-mandibular-dental-arches-periodontal-ligament-and-pulp-chambers-skl2:r3#maxillary-left-tooth-3",
+          "meshContour": {
+            "centroidM": [
+              0.017551634980065914,
+              0.0052,
+              0.01592168433404094
+            ],
+            "areaMm2": 6.8206293501,
+            "boundsM": [
+              [
+                0.01603387,
+                0.0052,
+                0.01444079
+              ],
+              [
+                0.01906114,
+                0.0052,
+                0.017398590000000002
+              ]
+            ]
+          },
+          "centroidSeparationMm": 0.024774163478039415,
+          "positiveMeshBoundSelectedRoot": true,
+          "positiveMeshBoundProximalRoot": true,
+          "positiveMeshBoundMidRoot": false,
+          "positiveMeshBoundFarModelledRoot": false,
+          "positiveMeshBoundApicalApproach": false
+        },
+        {
+          "triangles": 64,
+          "areaMm2": 6.39388255,
+          "seedsWallBinding": true,
+          "centroidMm": [
+            -17.58178,
+            5.2,
+            15.9122
+          ],
+          "boundsMm": [
+            [
+              -19.05562,
+              5.2,
+              14.56931
+            ],
+            [
+              -16.05156,
+              5.2,
+              17.68579
+            ]
+          ],
+          "toothIri": "urn:qualia:anatomy:medical-atlas:dental:adult-reference:adult-maxillary-and-mandibular-dental-arches-periodontal-ligament-and-pulp-chambers-skl2:r3#maxillary-right-tooth-3",
+          "meshContour": {
+            "centroidM": [
+              -0.017551640844090236,
+              0.0052,
+              0.015921671782342006
+            ],
+            "areaMm2": 6.8206729261,
+            "boundsM": [
+              [
+                -0.01906114,
+                0.0052,
+                0.01444079
+              ],
+              [
+                -0.01603387,
+                0.0052,
+                0.017398590000000002
+              ]
+            ]
+          },
+          "centroidSeparationMm": 0.03159245763924181,
+          "positiveMeshBoundSelectedRoot": true,
+          "positiveMeshBoundProximalRoot": true,
+          "positiveMeshBoundMidRoot": false,
+          "positiveMeshBoundFarModelledRoot": false,
+          "positiveMeshBoundApicalApproach": false
+        },
+        {
+          "triangles": 44,
+          "areaMm2": 4.62728861,
+          "seedsWallBinding": true,
+          "centroidMm": [
+            3.97882,
+            5.2,
+            20.99635
+          ],
+          "boundsMm": [
+            [
+              2.36586,
+              5.2,
+              19.88322
+            ],
+            [
+              5.44797,
+              5.2,
+              21.97532
+            ]
+          ],
+          "toothIri": "urn:qualia:anatomy:medical-atlas:dental:adult-reference:adult-maxillary-and-mandibular-dental-arches-periodontal-ligament-and-pulp-chambers-skl2:r3#maxillary-left-tooth-1",
+          "meshContour": {
+            "centroidM": [
+              0.0040501165885779705,
+              0.0052,
+              0.02099993248566151
+            ],
+            "areaMm2": 5.1968675865,
+            "boundsM": [
+              [
+                0.00229888,
+                0.0052,
+                0.01998526
+              ],
+              [
+                0.00580083,
+                0.0052,
+                0.02201449
+              ]
+            ]
+          },
+          "centroidSeparationMm": 0.07138653757096855,
+          "positiveMeshBoundSelectedRoot": true,
+          "positiveMeshBoundProximalRoot": true,
+          "positiveMeshBoundMidRoot": false,
+          "positiveMeshBoundFarModelledRoot": false,
+          "positiveMeshBoundApicalApproach": false
+        },
+        {
+          "triangles": 42,
+          "areaMm2": 4.61926446,
+          "seedsWallBinding": true,
+          "centroidMm": [
+            -4.00741,
+            5.2,
+            21.00168
+          ],
+          "boundsMm": [
+            [
+              -5.51668,
+              5.2,
+              19.91667
+            ],
+            [
+              -2.36495,
+              5.2,
+              21.97532
+            ]
+          ],
+          "toothIri": "urn:qualia:anatomy:medical-atlas:dental:adult-reference:adult-maxillary-and-mandibular-dental-arches-periodontal-ligament-and-pulp-chambers-skl2:r3#maxillary-right-tooth-1",
+          "meshContour": {
+            "centroidM": [
+              -0.0040501010588759705,
+              0.0052,
+              0.020999923937145497
+            ],
+            "areaMm2": 5.1968948279500005,
+            "boundsM": [
+              [
+                -0.00580083,
+                0.0052,
+                0.01998526
+              ],
+              [
+                -0.00229888,
+                0.0052,
+                0.02201449
+              ]
+            ]
+          },
+          "centroidSeparationMm": 0.04272716073764464,
+          "positiveMeshBoundSelectedRoot": true,
+          "positiveMeshBoundProximalRoot": true,
+          "positiveMeshBoundMidRoot": false,
+          "positiveMeshBoundFarModelledRoot": false,
+          "positiveMeshBoundApicalApproach": false
+        },
+        {
+          "triangles": 44,
+          "areaMm2": 4.06238017,
+          "seedsWallBinding": true,
+          "centroidMm": [
+            11.32286,
+            5.2,
+            19.41993
+          ],
+          "boundsMm": [
+            [
+              9.9127,
+              5.2,
+              18.39671
+            ],
+            [
+              12.78417,
+              5.2,
+              20.62712
+            ]
+          ],
+          "toothIri": "urn:qualia:anatomy:medical-atlas:dental:adult-reference:adult-maxillary-and-mandibular-dental-arches-periodontal-ligament-and-pulp-chambers-skl2:r3#maxillary-left-tooth-2",
+          "meshContour": {
+            "centroidM": [
+              0.011299996477046905,
+              0.0052,
+              0.01939983734031124
+            ],
+            "areaMm2": 4.43223623365,
+            "boundsM": [
+              [
+                0.00986684,
+                0.0052,
+                0.01836049
+              ],
+              [
+                0.01273316,
+                0.0052,
+                0.02043915
+              ]
+            ]
+          },
+          "centroidSeparationMm": 0.03043773406801327,
+          "positiveMeshBoundSelectedRoot": true,
+          "positiveMeshBoundProximalRoot": true,
+          "positiveMeshBoundMidRoot": true,
+          "positiveMeshBoundFarModelledRoot": true,
+          "positiveMeshBoundApicalApproach": false
+        },
+        {
+          "triangles": 42,
+          "areaMm2": 3.90490629,
+          "seedsWallBinding": true,
+          "centroidMm": [
+            -11.30937,
+            5.2,
+            19.43157
+          ],
+          "boundsMm": [
+            [
+              -12.68491,
+              5.2,
+              18.39671
+            ],
+            [
+              -10.06356,
+              5.2,
+              20.7813
+            ]
+          ],
+          "toothIri": "urn:qualia:anatomy:medical-atlas:dental:adult-reference:adult-maxillary-and-mandibular-dental-arches-periodontal-ligament-and-pulp-chambers-skl2:r3#maxillary-right-tooth-2",
+          "meshContour": {
+            "centroidM": [
+              -0.011299999460846505,
+              0.0052,
+              0.01939983583548266
+            ],
+            "areaMm2": 4.432236559000001,
+            "boundsM": [
+              [
+                -0.01273316,
+                0.0052,
+                0.01836049
+              ],
+              [
+                -0.00986684,
+                0.0052,
+                0.02043915
+              ]
+            ]
+          },
+          "centroidSeparationMm": 0.033088732245901226,
+          "positiveMeshBoundSelectedRoot": true,
+          "positiveMeshBoundProximalRoot": true,
+          "positiveMeshBoundMidRoot": true,
+          "positiveMeshBoundFarModelledRoot": true,
+          "positiveMeshBoundApicalApproach": false
+        }
+      ],
+      "unregisteredApertures": [],
+      "meshWallContours": 32,
+      "meshOpenVertices": 0,
+      "nativePick": {
+        "first_index": 371640,
+        "index_count": 4164,
+        "instance_slot": 0,
+        "iri": "urn:qualia:anatomy:medical-atlas:dental:adult-reference:adult-maxillary-and-mandibular-dental-arches-periodontal-ligament-and-pulp-chambers-skl2:r3#coronal-pulp-chamber-lumen",
+        "semantic_id_hex": "067dbf9114bcef33",
+        "surface_region": 2
+      }
+    },
+    {
+      "key": "axial-proximal-radicular-canals",
+      "target": 1,
+      "roster": "sagittal-incisor-molar",
+      "label": "Transverse section through anatomically matched maxillary proximal radicular pulp",
+      "plane": [
+        0.0,
+        1.0,
+        0.0,
+        -0.00835
+      ],
+      "wallIri": "urn:qualia:anatomy:medical-atlas:dental:adult-reference:adult-maxillary-and-mandibular-dental-arches-periodontal-ligament-and-pulp-chambers-skl2:r3#dental-and-alveolar-wall",
+      "lumenIri": "urn:qualia:anatomy:medical-atlas:dental:adult-reference:adult-maxillary-and-mandibular-dental-arches-periodontal-ligament-and-pulp-chambers-skl2:r3#radicular-root-canal-lumen",
+      "leaf": {
+        "path": "C:/github/synth/production/anatomy-wave71/dental-arches-pulp-r3/native-b/radicular/export/whole-arch-radicular-field.10d",
+        "sha256": "21588210b3f38d360997eb7e812c095f505fd0da5e5911a893b61ec7d0db3a10",
+        "bytes": 950720
+      },
+      "field": {
+        "path": "C:/github/synth/production/anatomy-wave71/dental-arches-pulp-r3/native-b/radicular/export/whole-arch-radicular-field.sdfb",
+        "sha256": "9ed6b48be42adaca11a9779efafff8c7f547183ff57c4a3fa40ee4273a75d61e",
+        "bytes": 458560
+      },
+      "descriptor": {
+        "path": "C:/github/synth/production/anatomy-wave71/dental-arches-pulp-r3/native-b/scored-native-cuts/export/sections/axial-proximal-radicular-canals.json",
+        "sha256": "873b13099a17e36a60d3290b750af8ca0f0efac7d546869188d1ac182372ab48",
+        "bytes": 1254
+      },
+      "sectionVariant": "9d same tissue and patient frame",
+      "reason": "The exact sagittal cut traverses both a chamber and its downstream canal. An axial level just downstream of the chamber verifies independently registered root contours.",
+      "angleDegrees": 90.0,
+      "nativeWallTriangles": 2426,
+      "nativeLumenTriangles": 482,
+      "genuineLumenTriangles": 482,
+      "sites": [
+        {
+          "triangles": 68,
+          "areaMm2": 7.50832047,
+          "seedsWallBinding": true,
+          "centroidMm": [
+            -28.10435,
+            8.35,
+            -5.46324
+          ],
+          "boundsMm": [
+            [
+              -29.70453,
+              8.35,
+              -7.52011
+            ],
+            [
+              -26.21432,
+              8.35,
+              -3.85392
+            ]
+          ],
+          "toothIri": "urn:qualia:anatomy:medical-atlas:dental:adult-reference:adult-maxillary-and-mandibular-dental-arches-periodontal-ligament-and-pulp-chambers-skl2:r3#maxillary-right-tooth-6",
+          "meshContour": {
+            "centroidM": [
+              -0.028128952185757786,
+              0.00835,
+              -0.0054152816324695326
+            ],
+            "areaMm2": 7.5226047224000006,
+            "boundsM": [
+              [
+                -0.02974893,
+                0.00835,
+                -0.00702932
+              ],
+              [
+                -0.0265091,
+                0.00835,
+                -0.003801
+              ]
+            ]
+          },
+          "centroidSeparationMm": 0.053900580333128494,
+          "positiveMeshBoundSelectedRoot": true,
+          "positiveMeshBoundProximalRoot": true,
+          "positiveMeshBoundMidRoot": true,
+          "positiveMeshBoundFarModelledRoot": true,
+          "positiveMeshBoundApicalApproach": false
+        },
+        {
+          "triangles": 76,
+          "areaMm2": 7.20835719,
+          "seedsWallBinding": true,
+          "centroidMm": [
+            28.10794,
+            8.35,
+            -5.47803
+          ],
+          "boundsMm": [
+            [
+              26.47739,
+              8.35,
+              -7.16867
+            ],
+            [
+              29.7413,
+              8.35,
+              -3.85392
+            ]
+          ],
+          "toothIri": "urn:qualia:anatomy:medical-atlas:dental:adult-reference:adult-maxillary-and-mandibular-dental-arches-periodontal-ligament-and-pulp-chambers-skl2:r3#maxillary-left-tooth-6",
+          "meshContour": {
+            "centroidM": [
+              0.028128952185757786,
+              0.00835,
+              -0.0054152816324695326
+            ],
+            "areaMm2": 7.5226047224000006,
+            "boundsM": [
+              [
+                0.0265091,
+                0.00835,
+                -0.00702932
+              ],
+              [
+                0.02974893,
+                0.00835,
+                -0.003801
+              ]
+            ]
+          },
+          "centroidSeparationMm": 0.06617302757210397,
+          "positiveMeshBoundSelectedRoot": true,
+          "positiveMeshBoundProximalRoot": true,
+          "positiveMeshBoundMidRoot": true,
+          "positiveMeshBoundFarModelledRoot": true,
+          "positiveMeshBoundApicalApproach": false
+        },
+        {
+          "triangles": 56,
+          "areaMm2": 5.38183274,
+          "seedsWallBinding": true,
+          "centroidMm": [
+            -29.86347,
+            8.35,
+            -16.21144
+          ],
+          "boundsMm": [
+            [
+              -31.47916,
+              8.35,
+              -17.61498
+            ],
+            [
+              -28.54916,
+              8.35,
+              -14.76711
+            ]
+          ],
+          "toothIri": "urn:qualia:anatomy:medical-atlas:dental:adult-reference:adult-maxillary-and-mandibular-dental-arches-periodontal-ligament-and-pulp-chambers-skl2:r3#maxillary-right-tooth-7",
+          "meshContour": {
+            "centroidM": [
+              -0.029829035022182603,
+              0.00835,
+              -0.016215345171413334
+            ],
+            "areaMm2": 5.93280588155,
+            "boundsM": [
+              [
+                -0.03128338,
+                0.00835,
+                -0.01766988
+              ],
+              [
+                -0.02837429,
+                0.00835,
+                -0.01476025
+              ]
+            ]
+          },
+          "centroidSeparationMm": 0.03465570748162697,
+          "positiveMeshBoundSelectedRoot": true,
+          "positiveMeshBoundProximalRoot": true,
+          "positiveMeshBoundMidRoot": true,
+          "positiveMeshBoundFarModelledRoot": true,
+          "positiveMeshBoundApicalApproach": false
+        },
+        {
+          "triangles": 56,
+          "areaMm2": 5.36356605,
+          "seedsWallBinding": true,
+          "centroidMm": [
+            29.863,
+            8.35,
+            -16.19023
+          ],
+          "boundsMm": [
+            [
+              28.54566,
+              8.35,
+              -17.61498
+            ],
+            [
+              31.49644,
+              8.35,
+              -14.76711
+            ]
+          ],
+          "toothIri": "urn:qualia:anatomy:medical-atlas:dental:adult-reference:adult-maxillary-and-mandibular-dental-arches-periodontal-ligament-and-pulp-chambers-skl2:r3#maxillary-left-tooth-7",
+          "meshContour": {
+            "centroidM": [
+              0.02982904033129075,
+              0.00835,
+              -0.01621535890184094
+            ],
+            "areaMm2": 5.932763634750001,
+            "boundsM": [
+              [
+                0.02837429,
+                0.00835,
+                -0.01766988
+              ],
+              [
+                0.03128338,
+                0.00835,
+                -0.01476025
+              ]
+            ]
+          },
+          "centroidSeparationMm": 0.042245956097285445,
+          "positiveMeshBoundSelectedRoot": true,
+          "positiveMeshBoundProximalRoot": true,
+          "positiveMeshBoundMidRoot": true,
+          "positiveMeshBoundFarModelledRoot": true,
+          "positiveMeshBoundApicalApproach": false
+        },
+        {
+          "triangles": 52,
+          "areaMm2": 5.0322305,
+          "seedsWallBinding": true,
+          "centroidMm": [
+            31.3664,
+            8.35,
+            -27.01546
+          ],
+          "boundsMm": [
+            [
+              29.97406,
+              8.35,
+              -28.2855
+            ],
+            [
+              32.83879,
+              8.35,
+              -25.83969
+            ]
+          ],
+          "toothIri": "urn:qualia:anatomy:medical-atlas:dental:adult-reference:adult-maxillary-and-mandibular-dental-arches-periodontal-ligament-and-pulp-chambers-skl2:r3#maxillary-left-tooth-8",
+          "meshContour": {
+            "centroidM": [
+              0.031328855474510336,
+              0.00835,
+              -0.02701531592319329
+            ],
+            "areaMm2": 5.4820129789,
+            "boundsM": [
+              [
+                0.029947210000000002,
+                0.00835,
+                -0.02838139
+              ],
+              [
+                0.03271399,
+                0.00835,
+                -0.02579503
+              ]
+            ]
+          },
+          "centroidSeparationMm": 0.03754480193541978,
+          "positiveMeshBoundSelectedRoot": true,
+          "positiveMeshBoundProximalRoot": true,
+          "positiveMeshBoundMidRoot": true,
+          "positiveMeshBoundFarModelledRoot": true,
+          "positiveMeshBoundApicalApproach": false
+        },
+        {
+          "triangles": 52,
+          "areaMm2": 5.02376087,
+          "seedsWallBinding": true,
+          "centroidMm": [
+            -31.37022,
+            8.35,
+            -27.03169
+          ],
+          "boundsMm": [
+            [
+              -32.92996,
+              8.35,
+              -28.32322
+            ],
+            [
+              -29.97796,
+              8.35,
+              -25.83969
+            ]
+          ],
+          "toothIri": "urn:qualia:anatomy:medical-atlas:dental:adult-reference:adult-maxillary-and-mandibular-dental-arches-periodontal-ligament-and-pulp-chambers-skl2:r3#maxillary-right-tooth-8",
+          "meshContour": {
+            "centroidM": [
+              -0.03132892647220639,
+              0.00835,
+              -0.0270152761894407
+            ],
+            "areaMm2": 5.48222829855,
+            "boundsM": [
+              [
+                -0.03271399,
+                0.00835,
+                -0.02838139
+              ],
+              [
+                -0.029947210000000002,
+                0.00835,
+                -0.02579503
+              ]
+            ]
+          },
+          "centroidSeparationMm": 0.04443611835790609,
+          "positiveMeshBoundSelectedRoot": true,
+          "positiveMeshBoundProximalRoot": true,
+          "positiveMeshBoundMidRoot": true,
+          "positiveMeshBoundFarModelledRoot": true,
+          "positiveMeshBoundApicalApproach": false
+        },
+        {
+          "triangles": 30,
+          "areaMm2": 2.1198758,
+          "seedsWallBinding": true,
+          "centroidMm": [
+            -25.7152,
+            8.35,
+            3.54857
+          ],
+          "boundsMm": [
+            [
+              -27.08501,
+              8.35,
+              2.30118
+            ],
+            [
+              -24.84199,
+              8.35,
+              4.53298
+            ]
+          ],
+          "toothIri": "urn:qualia:anatomy:medical-atlas:dental:adult-reference:adult-maxillary-and-mandibular-dental-arches-periodontal-ligament-and-pulp-chambers-skl2:r3#maxillary-right-tooth-5",
+          "meshContour": {
+            "centroidM": [
+              -0.025428820642487263,
+              0.00835,
+              0.003684805517489678
+            ],
+            "areaMm2": 2.6151890269,
+            "boundsM": [
+              [
+                -0.02626432,
+                0.00835,
+                0.00266584
+              ],
+              [
+                -0.02459298,
+                0.00835,
+                0.00470328
+              ]
+            ]
+          },
+          "centroidSeparationMm": 0.31713286274854746,
+          "positiveMeshBoundSelectedRoot": true,
+          "positiveMeshBoundProximalRoot": true,
+          "positiveMeshBoundMidRoot": true,
+          "positiveMeshBoundFarModelledRoot": true,
+          "positiveMeshBoundApicalApproach": false
+        },
+        {
+          "triangles": 30,
+          "areaMm2": 1.78449735,
+          "seedsWallBinding": true,
+          "centroidMm": [
+            22.10713,
+            8.35,
+            10.40593
+          ],
+          "boundsMm": [
+            [
+              21.356,
+              8.35,
+              9.49119
+            ],
+            [
+              22.89338,
+              8.35,
+              11.81655
+            ]
+          ],
+          "toothIri": "urn:qualia:anatomy:medical-atlas:dental:adult-reference:adult-maxillary-and-mandibular-dental-arches-periodontal-ligament-and-pulp-chambers-skl2:r3#maxillary-left-tooth-4",
+          "meshContour": {
+            "centroidM": [
+              0.02212888021873626,
+              0.00835,
+              0.010384638801688002
+            ],
+            "areaMm2": 2.4088185278500003,
+            "boundsM": [
+              [
+                0.02128934,
+                0.00835,
+                0.009436130000000001
+              ],
+              [
+                0.02296886,
+                0.00835,
+                0.01133371
+              ]
+            ]
+          },
+          "centroidSeparationMm": 0.030436608560017682,
+          "positiveMeshBoundSelectedRoot": true,
+          "positiveMeshBoundProximalRoot": true,
+          "positiveMeshBoundMidRoot": true,
+          "positiveMeshBoundFarModelledRoot": false,
+          "positiveMeshBoundApicalApproach": false
+        },
+        {
+          "triangles": 30,
+          "areaMm2": 1.7290323,
+          "seedsWallBinding": true,
+          "centroidMm": [
+            25.68173,
+            8.35,
+            3.69798
+          ],
+          "boundsMm": [
+            [
+              24.91025,
+              8.35,
+              2.84113
+            ],
+            [
+              26.58652,
+              8.35,
+              4.81667
+            ]
+          ],
+          "toothIri": "urn:qualia:anatomy:medical-atlas:dental:adult-reference:adult-maxillary-and-mandibular-dental-arches-periodontal-ligament-and-pulp-chambers-skl2:r3#maxillary-left-tooth-5",
+          "meshContour": {
+            "centroidM": [
+              0.025428803028095366,
+              0.00835,
+              0.0036848153784654826
+            ],
+            "areaMm2": 2.6151836084,
+            "boundsM": [
+              [
+                0.02459298,
+                0.00835,
+                0.00266584
+              ],
+              [
+                0.02626432,
+                0.00835,
+                0.00470328
+              ]
+            ]
+          },
+          "centroidSeparationMm": 0.25326934353963215,
+          "positiveMeshBoundSelectedRoot": true,
+          "positiveMeshBoundProximalRoot": true,
+          "positiveMeshBoundMidRoot": true,
+          "positiveMeshBoundFarModelledRoot": true,
+          "positiveMeshBoundApicalApproach": false
+        },
+        {
+          "triangles": 16,
+          "areaMm2": 1.15036664,
+          "seedsWallBinding": true,
+          "centroidMm": [
+            17.07762,
+            8.35,
+            16.08872
+          ],
+          "boundsMm": [
+            [
+              16.19921,
+              8.35,
+              15.58634
+            ],
+            [
+              18.09438,
+              8.35,
+              16.60462
+            ]
+          ],
+          "toothIri": "urn:qualia:anatomy:medical-atlas:dental:adult-reference:adult-maxillary-and-mandibular-dental-arches-periodontal-ligament-and-pulp-chambers-skl2:r3#maxillary-left-tooth-3",
+          "meshContour": {
+            "centroidM": [
+              0.017556675976988827,
+              0.00835,
+              0.015942273570097098
+            ],
+            "areaMm2": 1.9914461983,
+            "boundsM": [
+              [
+                0.01673634,
+                0.00835,
+                0.01514237
+              ],
+              [
+                0.01837248,
+                0.00835,
+                0.016740810000000002
+              ]
+            ]
+          },
+          "centroidSeparationMm": 0.5009403017526404,
+          "positiveMeshBoundSelectedRoot": true,
+          "positiveMeshBoundProximalRoot": true,
+          "positiveMeshBoundMidRoot": false,
+          "positiveMeshBoundFarModelledRoot": false,
+          "positiveMeshBoundApicalApproach": false
+        },
+        {
+          "triangles": 16,
+          "areaMm2": 0.62563705,
+          "seedsWallBinding": true,
+          "centroidMm": [
+            -4.1297,
+            8.35,
+            21.21941
+          ],
+          "boundsMm": [
+            [
+              -4.73319,
+              8.35,
+              20.81901
+            ],
+            [
+              -3.25447,
+              8.35,
+              21.56228
+            ]
+          ],
+          "toothIri": "urn:qualia:anatomy:medical-atlas:dental:adult-reference:adult-maxillary-and-mandibular-dental-arches-periodontal-ligament-and-pulp-chambers-skl2:r3#maxillary-right-tooth-1",
+          "meshContour": {
+            "centroidM": [
+              -0.004078904893055894,
+              0.00835,
+              0.020984698056040203
+            ],
+            "areaMm2": 1.5174210059,
+            "boundsM": [
+              [
+                -0.00502513,
+                0.00835,
+                0.02043665
+              ],
+              [
+                -0.0031324,
+                0.00835,
+                0.021532990000000002
+              ]
+            ]
+          },
+          "centroidSeparationMm": 0.24014545493689943,
+          "positiveMeshBoundSelectedRoot": true,
+          "positiveMeshBoundProximalRoot": true,
+          "positiveMeshBoundMidRoot": false,
+          "positiveMeshBoundFarModelledRoot": false,
+          "positiveMeshBoundApicalApproach": false
+        }
+      ],
+      "unregisteredApertures": [],
+      "meshWallContours": 32,
+      "meshOpenVertices": 0,
+      "nativePick": {
+        "first_index": 402192,
+        "index_count": 1446,
+        "instance_slot": 0,
+        "iri": "urn:qualia:anatomy:medical-atlas:dental:adult-reference:adult-maxillary-and-mandibular-dental-arches-periodontal-ligament-and-pulp-chambers-skl2:r3#radicular-root-canal-lumen",
+        "semantic_id_hex": "0431441d027ac5ce",
+        "surface_region": 2
+      }
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/dental-arches-pulp-r3/audit.py",
+      "sha256": "bfb185002d9a7774894260a15038b0146b3b8754f68d328738ac547f9d863fd2"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/dental-arches-pulp-r3/author.py",
+      "sha256": "5711522f967120930a7a50b2b8bc6f3a73537b05416d4327acf314e971a80b74"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/dental-arches-pulp-r3/canonical-neutral-controls/adult-maxillary-and-mandibular-dental-arches-periodontal-ligament-and-pulp-chambers-skl2-compile.log",
+      "sha256": "8ff0fb02f752cdb85dfb9123c240867cf7d217e81e509be81e3dd9d38241a2b3"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/dental-arches-pulp-r3/canonical-neutral-controls/adult-maxillary-and-mandibular-dental-arches-periodontal-ligament-and-pulp-chambers-skl2.hmc",
+      "sha256": "e3ea1c0ac5f4a23fdf9a7c06094d80f7bdc385b835dbfe7a4e86cadd9350e149"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/dental-arches-pulp-r3/canonical-neutral-controls/adult-maxillary-and-mandibular-dental-arches-periodontal-ligament-and-pulp-chambers-skl2.html",
+      "sha256": "04ff0bc0bc1685248a912d6f9076e27abd5aa54b1f583955028ed208f6aa437f"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/dental-arches-pulp-r3/canonical-neutral-controls/adult-maxillary-and-mandibular-dental-arches-periodontal-ligament-and-pulp-chambers-skl2.q42",
+      "sha256": "a69e8d0238de432ca98e4a88ef82604078edcabe5a8e79b7bd0e19bdd128ce3a"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/dental-arches-pulp-r3/canonical-neutral-controls/canonical-neutral-controls-preview.log",
+      "sha256": "20c6bb976af4de6a7c480721fad074ad86698ed73b1da7570b44a27c1a4a16ac"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/dental-arches-pulp-r3/canonical-neutral-controls/canonical-neutral-controls-reopen.log",
+      "sha256": "1bb03981a24f8501ec2add158f7cf93b03d997ecc45e732e57dc6e3545c6b759"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/dental-arches-pulp-r3/canonical-neutral-controls/canonical-neutral-controls-verify.log",
+      "sha256": "70cb6cf509d93ca909a526b9ddf8deb65ccf065c7e44447110135681da720d52"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/dental-arches-pulp-r3/canonical-neutral-controls/element-compile.log",
+      "sha256": "4f99c17100c36c117b8bed519b67e83a8b4c0dc15f93a1a3b8c3bac8f3020f55"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/dental-arches-pulp-r3/canonical-neutral-controls/element.n3",
+      "sha256": "81cdd169a0867e8c2f61caeab5ad851c83c900aec8c4bde39f304d7f87ea30e0"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/dental-arches-pulp-r3/canonical-neutral-controls/element.q42",
+      "sha256": "d92988c1bea46ff2cfabfd44ecfe1473a2ffb9dba5bc890d6a6e8d4b38266813"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/dental-arches-pulp-r3/canonical-neutral-controls/element.shacl.ttl",
+      "sha256": "a537d80cb18ea46dac74a106f9ec4554ace3a8e18eecffdb8ddffc92f1174135"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/dental-arches-pulp-r3/canonical-neutral-controls/element.shex",
+      "sha256": "7ade976d7a59b1273cfd22930cee35ca563870c040dcc2ad4a37e87e9ec00418"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/dental-arches-pulp-r3/canonical-neutral-controls/export/adult-maxillary-and-mandibular-dental-arches-periodontal-ligament-and-pulp-chambers-skl2.10d",
+      "sha256": "683bb990df64771e0ec2d5968702480e9c1555fe88a968475aa7c7d26c0efbcf"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/dental-arches-pulp-r3/canonical-neutral-controls/export/adult-maxillary-and-mandibular-dental-arches-periodontal-ligament-and-pulp-chambers-skl2.sdfb",
+      "sha256": "12ea3867de429ad1d742590242dc09210d1b62c4cf66155fc570ecd00c4a8177"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/dental-arches-pulp-r3/canonical-neutral-controls/export/authoring/cutaways.vibe",
+      "sha256": "90d9f31a1587da8cf57787c33204dde2c0c884cea4013b38a670a66f68f84541"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/dental-arches-pulp-r3/canonical-neutral-controls/export/authoring/morphology-controls.vibe",
+      "sha256": "adf46e507fc3eb385ba8de648064d6f1aeb73962961409d4d6dea03394830c63"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/dental-arches-pulp-r3/canonical-neutral-controls/export/authoring/radicular.vibe",
+      "sha256": "5dd7cadb76a46adcf02ecbd0697c5d301ff80ae3926430445c5bdfdf7ebbcc10"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/dental-arches-pulp-r3/canonical-neutral-controls/export/authoring/source.vibe",
+      "sha256": "0072ba6fb9aaf2dc753616055aba6072456fabb094a8b18e84e85272934d0fce"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/dental-arches-pulp-r3/canonical-neutral-controls/export/manifest.q42.yaml",
+      "sha256": "00e9a23ebf37a50fe7405695177dac66ec716943aff09a3581fab92b08274afe"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/dental-arches-pulp-r3/canonical-neutral-controls/export/retained/whole-arch-radicular-field.10d",
+      "sha256": "21588210b3f38d360997eb7e812c095f505fd0da5e5911a893b61ec7d0db3a10"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/dental-arches-pulp-r3/canonical-neutral-controls/export/retained/whole-arch-radicular-field.sdfb",
+      "sha256": "9ed6b48be42adaca11a9779efafff8c7f547183ff57c4a3fa40ee4273a75d61e"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/dental-arches-pulp-r3/canonical-neutral-controls/export/rights/authorship.n3",
+      "sha256": "73ce0bee9d3270fb6327fa623d167b3aeba55c90c40bf59bfed3a18c4237cb45"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/dental-arches-pulp-r3/canonical-neutral-controls/export/section-controls/panoramic-coronal-arch.10d",
+      "sha256": "0aac849b9330fdd199646f2578dc3c6b6ba134d0bfe99c1a48d00d79440d2544"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/dental-arches-pulp-r3/canonical-neutral-controls/export/section-controls/sagittal-incisor-molar.10d",
+      "sha256": "7ac95bf016281106c49f4f21fba9110c698ad41139ad56744cb46450a5f973a3"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/dental-arches-pulp-r3/canonical-neutral-controls/export/sections/axial-proximal-radicular-canals.json",
+      "sha256": "873b13099a17e36a60d3290b750af8ca0f0efac7d546869188d1ac182372ab48"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/dental-arches-pulp-r3/canonical-neutral-controls/export/sections/axial-pulp-chambers.json",
+      "sha256": "1d4ff51d37997cc747e39d43b04827414f3f105ba36c85f6d6ce1c7211561629"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/dental-arches-pulp-r3/canonical-neutral-controls/export/semantics/adult-maxillary-and-mandibular-dental-arches-periodontal-ligament-and-pulp-chambers-skl2.q42",
+      "sha256": "a69e8d0238de432ca98e4a88ef82604078edcabe5a8e79b7bd0e19bdd128ce3a"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/dental-arches-pulp-r3/canonical-neutral-controls/export/semantics/element.n3",
+      "sha256": "81cdd169a0867e8c2f61caeab5ad851c83c900aec8c4bde39f304d7f87ea30e0"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/dental-arches-pulp-r3/canonical-neutral-controls/export/semantics/element.q42",
+      "sha256": "d92988c1bea46ff2cfabfd44ecfe1473a2ffb9dba5bc890d6a6e8d4b38266813"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/dental-arches-pulp-r3/canonical-neutral-controls/export/semantics/element.shacl.ttl",
+      "sha256": "a537d80cb18ea46dac74a106f9ec4554ace3a8e18eecffdb8ddffc92f1174135"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/dental-arches-pulp-r3/canonical-neutral-controls/export/semantics/element.shex",
+      "sha256": "7ade976d7a59b1273cfd22930cee35ca563870c040dcc2ad4a37e87e9ec00418"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/dental-arches-pulp-r3/canonical-neutral-controls/export/semantics/partonomy-rules.n3",
+      "sha256": "00518b8dcedb66d79fffadaf3ad8928c8b333882f1c6123aaed9833d81757f41"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/dental-arches-pulp-r3/canonical-neutral-controls/export/species.md",
+      "sha256": "993a6b6232bd33dbe6813e61cb2ffa090d9fdf71aba1bfc82a3c801bc73d8ea8"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/dental-arches-pulp-r3/canonical-neutral-controls/export/supplement/pulp-cast.10d",
+      "sha256": "c627141560347b72cd76683869035d6a31907c03ebd70d451c82b345e6e87082"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/dental-arches-pulp-r3/canonical-neutral-controls/export/supplement/tooth-root-collar-dissection.10d",
+      "sha256": "f43b89a55cf3063a90eed1c402639fc6836828a6e75b95d7c04df7fd6695bfb1"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/dental-arches-pulp-r3/canonical-neutral-controls/export/support/mesh-registered-signed-paths.json",
+      "sha256": "c73409bb11120f016c75ae8aeef9f9b28977ac7c98a0be68f81d61ff534ef7aa"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/dental-arches-pulp-r3/canonical-neutral-controls/export/support/native-identity-and-registration.json",
+      "sha256": "d85e1f8803a800ff5d6704e5f29c1e09a18914a72100330f768270158fb830d4"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/dental-arches-pulp-r3/canonical-neutral-controls/export/support/paired-fields.json",
+      "sha256": "f8d3feff5c962614b7d33519dcd8f3f8eae74f887721fde0f0812faf38c60be3"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/dental-arches-pulp-r3/canonical-neutral-controls/export/support/registered-apical-approach.json",
+      "sha256": "92de7d45b34a6ce1e0d3e522cb9360cce952bda42f8623c4859d4fe003b31608"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/dental-arches-pulp-r3/canonical-neutral-controls/export/support/registered-clearance.json",
+      "sha256": "c7d4c7555a2e07b797573b3004d3ab9ec501d293766ac69c3ced8fc765f2f17b"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/dental-arches-pulp-r3/canonical-neutral-controls/export/support/section-audit.json",
+      "sha256": "72c65c32285f4428263ea78da9312815096f5fac74d377f392babc86a7e21b95"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/dental-arches-pulp-r3/canonical-neutral-controls/export/support/semantic-parity.json",
+      "sha256": "4cd37f496d4d26148b9b50ea55938e68b6681af4e5850b8890eeda7084211856"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/dental-arches-pulp-r3/canonical-neutral-controls/export/support/signed-route-audit.json",
+      "sha256": "50625a1bd4e71177b3134d0a484673fd926546016f9249ec401a0e9822e214d5"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/dental-arches-pulp-r3/canonical-neutral-controls/export/support/topology.json",
+      "sha256": "5df30ca79c3a49c5ee906aa7cd355bb59f6c8211fff249c57e30e418d9598fba"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/dental-arches-pulp-r3/canonical-neutral-controls/manifest.q42.yaml",
+      "sha256": "00e9a23ebf37a50fe7405695177dac66ec716943aff09a3581fab92b08274afe"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/dental-arches-pulp-r3/canonical-neutral-controls/model-parameter-ledger.json",
+      "sha256": "04eb99a2a6ab90f064785aa9843450d63b4f73cf65f383bbcd9b2cc199023887"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/dental-arches-pulp-r3/canonical-neutral-controls/native-model-validation.json",
+      "sha256": "21e73cc38b7501c71fceaf06741b9eecd854992b7ab94dd54dd028732efb0b75"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/dental-arches-pulp-r3/canonical-neutral-controls/partonomy-rules.n3",
+      "sha256": "00518b8dcedb66d79fffadaf3ad8928c8b333882f1c6123aaed9833d81757f41"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/dental-arches-pulp-r3/canonical-neutral-controls/physical-hmc-members.json",
+      "sha256": "e0193a557784283ca2e4c596cd96041763b4975c038ea6379a4a99c9231d4dd0"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/dental-arches-pulp-r3/canonical-neutral-controls/preview/front-view-assumed.png",
+      "sha256": "3e340c3bad94a2bf97bec209b715135c582a7dc8a64e6c59c53e8d33b1fbb0f1"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/dental-arches-pulp-r3/canonical-neutral-controls/preview/index.html",
+      "sha256": "fd54d389748913454cdacbff16c017c5b4211af67b578e5250ed7ff04236ee2f"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/dental-arches-pulp-r3/canonical-neutral-controls/preview/review-receipt.json",
+      "sha256": "cfb18006ef734c9c93ac37d84a53bcfb329129794e7b6e22c69ac6f8c88b0919"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/dental-arches-pulp-r3/canonical-neutral-controls/preview/side-view-assumed.png",
+      "sha256": "1fcb34d5d942686995a209a27d6ead71bc55c57cf45bb909cf56f605df9d6f80"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/dental-arches-pulp-r3/canonical-neutral-controls/preview/three-quarter-view-assumed.png",
+      "sha256": "0afb58e07955eea98758fbddab245a02c855b5f9ee17cc414efc4359b8038bbe"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/dental-arches-pulp-r3/canonical-neutral-controls/producer-visual-review.json",
+      "sha256": "c43dc9fe990abad734943ba555ad4dde2ec492302e7d41db696dc2d008ae8f98"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/dental-arches-pulp-r3/canonical-neutral-controls/repack.log",
+      "sha256": "f9226ca3f81c89d2327c12971316dd269ee82f892eda0df5afe936354b7310e8"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/dental-arches-pulp-r3/canonical-neutral-controls/repack.vibe",
+      "sha256": "c5a320ad80e6c11b7a13d4efa72b69cd589c516f7571f1cd85c7913feb993f73"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/dental-arches-pulp-r3/canonical-neutral-controls/semantic-parity.json",
+      "sha256": "4cd37f496d4d26148b9b50ea55938e68b6681af4e5850b8890eeda7084211856"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/dental-arches-pulp-r3/canonical-neutral-controls/species.md",
+      "sha256": "993a6b6232bd33dbe6813e61cb2ffa090d9fdf71aba1bfc82a3c801bc73d8ea8"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/dental-arches-pulp-r3/canonical-neutral-controls/strict/adult-maxillary-and-mandibular-dental-arches-periodontal-ligament-and-pulp-chambers-skl2.hmc",
+      "sha256": "e3ea1c0ac5f4a23fdf9a7c06094d80f7bdc385b835dbfe7a4e86cadd9350e149"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/dental-arches-pulp-r3/native-a/identify/ontology-readback.json",
+      "sha256": "a8051ef7470305b001406b27ac7d9ba1da8ad1d34fa946514dbe3a776c6e4f02"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/dental-arches-pulp-r3/native-b/geometry/export/anatomy.10d",
+      "sha256": "0917369ac1b7fa81920f3f7e3c2ef421a8de350837676d6075aeb6a1b83dbefe"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/dental-arches-pulp-r3/native-b/geometry/pulp-cast-views/front-view-assumed.png",
+      "sha256": "bfabf00bd0bd5c28305c14c3b797d15217a8b61611c87567f3c6da90f89f1459"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/dental-arches-pulp-r3/native-b/geometry/pulp-cast-views/index.html",
+      "sha256": "885429bbd4a42a894c589ee27f7e03205ef1a5385c31e8fd83fad007ae5add09"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/dental-arches-pulp-r3/native-b/geometry/pulp-cast-views/review-receipt.json",
+      "sha256": "98edece4178c1249e865bdc7c5c22db2760a0ea53e08bbd784521b7de6e42e4b"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/dental-arches-pulp-r3/native-b/geometry/pulp-cast-views/side-view-assumed.png",
+      "sha256": "c0a1542c4287738e50bcb16825be06646d2c7a7e0f8d36f6071123f76561c5e6"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/dental-arches-pulp-r3/native-b/geometry/pulp-cast-views/three-quarter-view-assumed.png",
+      "sha256": "0eaa4bdc62de933d7639041a729bdcc690a0d1f977396505a2886ead30c345ee"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/dental-arches-pulp-r3/native-b/geometry/registered-apical-approach.json",
+      "sha256": "92de7d45b34a6ce1e0d3e522cb9360cce952bda42f8623c4859d4fe003b31608"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/dental-arches-pulp-r3/native-b/geometry/registered-clearance.json",
+      "sha256": "c7d4c7555a2e07b797573b3004d3ab9ec501d293766ac69c3ced8fc765f2f17b"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/dental-arches-pulp-r3/native-b/geometry/tooth-root-collar-dissection-views/front-view-assumed.png",
+      "sha256": "718d4c5848e7c5cb7e3e7e331b622e714a6395a579d94f3b0604e3aa3ffdbb99"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/dental-arches-pulp-r3/native-b/geometry/tooth-root-collar-dissection-views/index.html",
+      "sha256": "9808cc6f1f09e4c4caac325ed474af191c1064df40944aed0b7da9a94b1eb919"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/dental-arches-pulp-r3/native-b/geometry/tooth-root-collar-dissection-views/review-receipt.json",
+      "sha256": "b970c6ab40450e70b32a54757ab57d9178d7f4b8b67de80896451a73a4fd1ee2"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/dental-arches-pulp-r3/native-b/geometry/tooth-root-collar-dissection-views/side-view-assumed.png",
+      "sha256": "a49e93678934bb6fadd2cabcca0460972b88f32a81b80d7b6a031a4a4ab142a5"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/dental-arches-pulp-r3/native-b/geometry/tooth-root-collar-dissection-views/three-quarter-view-assumed.png",
+      "sha256": "d3abc9b534a72c778c313366293a20b6370e17db27939b1734193de4c658be8d"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/dental-arches-pulp-r3/native-b/geometry/topology.json",
+      "sha256": "5df30ca79c3a49c5ee906aa7cd355bb59f6c8211fff249c57e30e418d9598fba"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/dental-arches-pulp-r3/native-b/mesh-registered-signed-paths.json",
+      "sha256": "c73409bb11120f016c75ae8aeef9f9b28977ac7c98a0be68f81d61ff534ef7aa"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/dental-arches-pulp-r3/native-b/morphology-controls/export/section-controls/panoramic-coronal-arch.10d",
+      "sha256": "0aac849b9330fdd199646f2578dc3c6b6ba134d0bfe99c1a48d00d79440d2544"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/dental-arches-pulp-r3/native-b/morphology-controls/export/section-controls/sagittal-incisor-molar.10d",
+      "sha256": "7ac95bf016281106c49f4f21fba9110c698ad41139ad56744cb46450a5f973a3"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/dental-arches-pulp-r3/native-b/morphology-controls/panoramic-coronal-arch-views/front-view-assumed.png",
+      "sha256": "6da678c169a4cc2db4cfedd006fec17f4fb2988de20cb25a565536fcd9072481"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/dental-arches-pulp-r3/native-b/morphology-controls/panoramic-coronal-arch-views/side-view-assumed.png",
+      "sha256": "b1ab21ed8e28baf9fb189ae40216bfc0fc8181861c7e0035c57c8f956ca00086"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/dental-arches-pulp-r3/native-b/morphology-controls/panoramic-coronal-arch-views/three-quarter-view-assumed.png",
+      "sha256": "c6112dbc4c78558327c03f193c82d874666abb36b8671c3d735db4b2e01ef2bf"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/dental-arches-pulp-r3/native-b/morphology-controls/sagittal-incisor-molar-views/front-view-assumed.png",
+      "sha256": "27d442d15d06c08fe0ec6de5cab58ff7b2c702f595abf6b77f06b7bc9f3fba7a"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/dental-arches-pulp-r3/native-b/morphology-controls/sagittal-incisor-molar-views/side-view-assumed.png",
+      "sha256": "e8902362d09713e6f53e2804a3ad92e5b125b6ad69d22706b0622d45c3bca741"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/dental-arches-pulp-r3/native-b/morphology-controls/sagittal-incisor-molar-views/three-quarter-view-assumed.png",
+      "sha256": "60038e84df4b563b8bfddbdbed26a402393ed35f59ec674944eb92402dac6d7e"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/dental-arches-pulp-r3/native-b/morphology-controls/source.vibe",
+      "sha256": "adf46e507fc3eb385ba8de648064d6f1aeb73962961409d4d6dea03394830c63"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/dental-arches-pulp-r3/native-b/native-identity-and-registration.json",
+      "sha256": "d85e1f8803a800ff5d6704e5f29c1e09a18914a72100330f768270158fb830d4"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/dental-arches-pulp-r3/native-b/paired-fields.json",
+      "sha256": "f8d3feff5c962614b7d33519dcd8f3f8eae74f887721fde0f0812faf38c60be3"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/dental-arches-pulp-r3/native-b/primary/export/adult-maxillary-and-mandibular-dental-arches-periodontal-ligament-and-pulp-chambers-skl2.10d",
+      "sha256": "683bb990df64771e0ec2d5968702480e9c1555fe88a968475aa7c7d26c0efbcf"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/dental-arches-pulp-r3/native-b/primary/export/adult-maxillary-and-mandibular-dental-arches-periodontal-ligament-and-pulp-chambers-skl2.sdfb",
+      "sha256": "12ea3867de429ad1d742590242dc09210d1b62c4cf66155fc570ecd00c4a8177"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/dental-arches-pulp-r3/native-b/primary/source.vibe",
+      "sha256": "0072ba6fb9aaf2dc753616055aba6072456fabb094a8b18e84e85272934d0fce"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/dental-arches-pulp-r3/native-b/radicular/export/whole-arch-radicular-field.10d",
+      "sha256": "21588210b3f38d360997eb7e812c095f505fd0da5e5911a893b61ec7d0db3a10"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/dental-arches-pulp-r3/native-b/radicular/export/whole-arch-radicular-field.sdfb",
+      "sha256": "9ed6b48be42adaca11a9779efafff8c7f547183ff57c4a3fa40ee4273a75d61e"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/dental-arches-pulp-r3/native-b/radicular/source.vibe",
+      "sha256": "5dd7cadb76a46adcf02ecbd0697c5d301ff80ae3926430445c5bdfdf7ebbcc10"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/dental-arches-pulp-r3/native-b/scored-native-cuts/export/sections/axial-proximal-radicular-canals.json",
+      "sha256": "873b13099a17e36a60d3290b750af8ca0f0efac7d546869188d1ac182372ab48"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/dental-arches-pulp-r3/native-b/scored-native-cuts/export/sections/axial-pulp-chambers.json",
+      "sha256": "1d4ff51d37997cc747e39d43b04827414f3f105ba36c85f6d6ce1c7211561629"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/dental-arches-pulp-r3/native-b/scored-native-cuts/source.vibe",
+      "sha256": "90d9f31a1587da8cf57787c33204dde2c0c884cea4013b38a670a66f68f84541"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/dental-arches-pulp-r3/native-b/selected-section-audit-neutral-controls.json",
+      "sha256": "72c65c32285f4428263ea78da9312815096f5fac74d377f392babc86a7e21b95"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/dental-arches-pulp-r3/native-b/signed-route-audit.json",
+      "sha256": "50625a1bd4e71177b3134d0a484673fd926546016f9249ec401a0e9822e214d5"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/dental-arches-pulp-r3/native-c/refinement-limit.json",
+      "sha256": "871c80688f9e2bcfd9f77de4c6365137d27d0c1420a63318e69f0cc204fd9a5f"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/dental-arches-pulp-r3/neutral_controls.py",
+      "sha256": "e6ccc5768bcdc26d0b8a2252c91becff27931ff79865095cf6fd04c90fb8583d"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave71/dental-arches-pulp-r3/selection.json",
+      "sha256": "2ffe25478edfc97fadf5db3dae78d97831bbcd3c344bbc5508a0d424e6c82da6"
+    }
+  ]
+}
